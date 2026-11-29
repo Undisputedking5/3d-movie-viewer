@@ -1,0 +1,8 @@
+[
+  { "id": "savannah-signal", "title": "Savannah Signal", "rating": "PG-13", "runtimeMin": 142, "genres": ["Sci-Fi", "Adventure"], "formats": ["IMAX", "3D", "2D"], "poster": "linear-gradient(160deg,#0ea5e9,#1e1b4b 70%)" },
+  { "id": "the-last-matatu", "title": "The Last Matatu", "rating": "16", "runtimeMin": 118, "genres": ["Action", "Thriller"], "formats": ["2D", "3D"], "poster": "linear-gradient(160deg,#f59e0b,#7c2d12 70%)" },
+  { "id": "tides-of-lamu", "title": "Tides of Lamu", "rating": "PG", "runtimeMin": 104, "genres": ["Drama", "Romance"], "formats": ["2D"], "poster": "linear-gradient(160deg,#14b8a6,#164e63 70%)" },
+  { "id": "kilele", "title": "Kilele: Rise of the Mountain", "rating": "PG", "runtimeMin": 97, "genres": ["Animation", "Family"], "formats": ["3D", "2D", "IMAX"], "poster": "linear-gradient(160deg,#84cc16,#14532d 70%)" },
+  { "id": "nairobi-after-dark", "title": "Nairobi After Dark", "rating": "18", "runtimeMin": 126, "genres": ["Crime", "Mystery"], "formats": ["2D"], "poster": "linear-gradient(160deg,#a855f7,#111827 70%)" },
+  { "id": "orbit-zero", "title": "Orbit Zero", "rating": "PG-13", "runtimeMin": 151, "genres": ["Sci-Fi", "Action"], "formats": ["IMAX", "3D"], "poster": "linear-gradient(160deg,#ef4444,#0f172a 70%)" }
+]
