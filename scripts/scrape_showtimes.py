@@ -9,14 +9,14 @@ Scrape Kenyan cinema showtimes into data/showtimes.scraped.json.
 How it fits the app
 -------------------
 * The Next.js app reads data/showtimes.scraped.json if it exists and has
-  "source": "scraped" with at least one showtime. Otherwise it falls back to the
-  weekly template in data/schedule.json, so the site always works.
+  "source": "scraped" with at least one showtime. Otherwise it uses the bundled
+  snapshot in data/showtimes.json (real listings copied on 29 Nov 2026).
 * Each cinema has an entry in SOURCES with the page to load and CSS selectors.
   Cinema websites change often and some render with JavaScript, so the selectors
   below are starting points: open the page in a browser, inspect a showtime card,
   and adjust them. When a source fails, the script logs why and keeps going.
-* --fallback seed writes the seed schedule expanded to real dates, tagged
-  "source": "seed" (the app ignores it, but it is handy for checking the format).
+* --fallback seed copies the bundled snapshot, tagged "source": "seed"
+  (the app ignores it, but it is handy for checking the format).
 
 Output format (one entry per screening)::
 
@@ -64,10 +64,10 @@ SOURCES: list[Source] = [
     ),
     Source(
         name="Anga Cinemas (Panari Sky Centre)",
-        url="https://www.angacinemas.com/",
+        url="https://cinema.angacinemas.com/sky",
         halls={"panari": "panari-screen-1"},
         default_hall="panari-screen-1",
-        notes="Verify the official URL; Anga also posts weekly line-ups on social media.",
+        notes="Anga lists times and a price per showtime on /sky and /schedule.",
     ),
     Source(
         name="Nyali Cinemax",
@@ -171,26 +171,10 @@ def parse(src: Source, html: str, on_date: str, known_movies: dict[str, str]) ->
 
 
 def seed_fallback(start: date, days: int) -> list[dict]:
-    schedule = json.loads((DATA / "schedule.json").read_text())
-    out = []
-    for i in range(days):
-        d = start + timedelta(days=i)
-        js_day = (d.weekday() + 1) % 7  # Python Mon=0 → JS Sun=0
-        for slot in schedule["slots"]:
-            if "days" in slot and js_day not in slot["days"]:
-                continue
-            for t in slot["times"]:
-                out.append(
-                    {
-                        "id": f"{slot['hallId']}_{d.isoformat()}_{t.replace(':', '')}",
-                        "hallId": slot["hallId"],
-                        "movieId": slot["movieId"],
-                        "date": d.isoformat(),
-                        "time": t,
-                        "format": slot["format"],
-                    }
-                )
-    return out
+    """The bundled snapshot (data/showtimes.json), limited to the requested window."""
+    snap = json.loads((DATA / "showtimes.json").read_text())
+    last = (start + timedelta(days=days)).isoformat()
+    return [s for s in snap["showtimes"] if start.isoformat() <= s["date"] < last]
 
 
 def main() -> int:
@@ -220,11 +204,11 @@ def main() -> int:
     if scraped:
         payload = {"source": "scraped", "generatedAt": datetime.now().isoformat(timespec="seconds"), "showtimes": scraped}
     elif args.fallback == "seed":
-        print("[fallback] nothing scraped; writing seed schedule (the app will keep using its built-in seed)", file=sys.stderr)
+        print("[fallback] nothing scraped; writing a copy of the bundled snapshot (the app keeps using data/showtimes.json)", file=sys.stderr)
         payload = {"source": "seed", "generatedAt": datetime.now().isoformat(timespec="seconds"),
                    "showtimes": seed_fallback(today, args.days)}
     else:
-        print("[fallback] nothing scraped; leaving existing data untouched. The app uses data/schedule.json.", file=sys.stderr)
+        print("[fallback] nothing scraped; leaving existing data untouched. The app uses data/showtimes.json.", file=sys.stderr)
         return 0
 
     args.out.write_text(json.dumps(payload, indent=2) + "\n")

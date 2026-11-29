@@ -17,8 +17,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Header />
           <main className="flex-1 flex flex-col">{children}</main>
           <footer className="border-t border-white/5 px-4 py-6 text-center text-xs text-slate-500">
-            Viti254 is an independent seat-preview tool. Layouts and showtimes are sample data; seats are booked
-            on each cinema&apos;s own website.
+            Viti254 is an independent seat-preview tool, not affiliated with any cinema. Showtimes are copied from the cinemas&apos;
+            public listings; hall layouts are approximations and taken seats are simulated. Book on each cinema&apos;s own website.
           </footer>
         </Providers>
       </body>

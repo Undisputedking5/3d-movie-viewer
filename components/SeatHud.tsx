@@ -14,11 +14,15 @@ export default function SeatHud({
   metrics,
   row,
   seat,
+  price,
+  estimated,
   compact,
 }: {
   metrics: SeatMetrics;
   row: Row;
   seat: Seat;
+  price: number;
+  estimated?: boolean;
   compact?: boolean;
 }) {
   const booked = seat.status === "booked";
@@ -48,7 +52,8 @@ export default function SeatHud({
             </div>
             <div className="mt-0.5 text-[11px] text-slate-400">
               {row.tier}
-              {row.tier === "Couple" ? " sofa" : ""} · {formatKes(row.priceKes)}
+              {row.tier === "Couple" ? " sofa" : ""} · {estimated ? "≈ " : ""}
+              {formatKes(price)}
               {booked && <span className="ml-1 text-rose-300">· booked</span>}
             </div>
           </div>
