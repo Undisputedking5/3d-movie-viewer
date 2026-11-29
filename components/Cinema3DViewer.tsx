@@ -9,6 +9,10 @@ import { EYE_HEIGHT, findSeat, hallHalfWidth, rowSeatWidth, screenCentreY, seatI
 
 export interface Cinema3DViewerProps {
   hall: Hall;
+  /** YouTube id of the trailer to play on the screen. */
+  trailerId?: string | null;
+  trailerOn?: boolean;
+  muted?: boolean;
   picked: Set<string>;
   recommended: Set<string>;
   focus: string | null;
@@ -280,6 +284,55 @@ function Screen({ hall }: { hall: Hall }) {
   );
 }
 
+/** CSS pixels per metre for drei <Html transform> at the default distanceFactor (10 / 400 m per px). */
+const HTML_PX_PER_M = 40;
+
+/**
+ * The trailer is a YouTube iframe placed on the screen plane with CSS 3D transforms.
+ * (A cross-origin video can't be used as a WebGL texture, so the iframe floats exactly over the screen mesh.)
+ */
+function TrailerOnScreen({ hall, videoId, muted }: { hall: Hall; videoId: string; muted: boolean }) {
+  const d = hall.dimensions;
+  const ref = useRef<HTMLIFrameElement>(null);
+  const w = Math.round(d.screenWidthMeters * HTML_PX_PER_M);
+  const h = Math.round(d.screenHeightMeters * HTML_PX_PER_M);
+  const send = (func: string) =>
+    ref.current?.contentWindow?.postMessage(JSON.stringify({ event: "command", func, args: [] }), "*");
+  useEffect(() => {
+    send(muted ? "mute" : "unMute");
+  }, [muted]);
+  // drei's <Html> loses its content if it mounts before the canvas finishes wiring events, so mount it a beat later.
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    const t = setTimeout(() => setReady(true), 400);
+    return () => clearTimeout(t);
+  }, []);
+  if (!ready) return null;
+  const src =
+    `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&mute=1&controls=0&loop=1&playlist=${videoId}` +
+    `&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3&enablejsapi=1`;
+  return (
+    <Html
+      transform
+      pointerEvents="none"
+      position={[0, screenCentreY(hall), 0.03]}
+      zIndexRange={[5, 0]}
+      style={{ width: w, height: h, pointerEvents: "none", background: "#000" }}
+    >
+      <iframe
+        ref={ref}
+        src={src}
+        width={w}
+        height={h}
+        title="Trailer"
+        allow="autoplay; encrypted-media"
+        style={{ border: 0, pointerEvents: "none", display: "block" }}
+        onLoad={() => setTimeout(() => send(muted ? "mute" : "unMute"), 600)}
+      />
+    </Html>
+  );
+}
+
 function Room({ hall }: { hall: Hall }) {
   const d = hall.dimensions;
   const half = hallHalfWidth(hall) + 1.4;
@@ -529,6 +582,7 @@ export default function Cinema3DViewer(props: Cinema3DViewerProps) {
       <hemisphereLight args={["#475569", "#0b0d14", 0.9]} />
       <Room hall={hall} />
       <Screen hall={hall} />
+      {props.trailerId && props.trailerOn && <TrailerOnScreen hall={hall} videoId={props.trailerId} muted={props.muted ?? true} />}
       <RowLabels hall={hall} />
       <Seats {...props} />
       <FovGuides hall={hall} focus={focus} />

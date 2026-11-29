@@ -1,8 +1,163 @@
 [
-  { "id": "savannah-signal", "title": "Savannah Signal", "rating": "PG-13", "runtimeMin": 142, "genres": ["Sci-Fi", "Adventure"], "formats": ["IMAX", "3D", "2D"], "poster": "linear-gradient(160deg,#0ea5e9,#1e1b4b 70%)" },
-  { "id": "the-last-matatu", "title": "The Last Matatu", "rating": "16", "runtimeMin": 118, "genres": ["Action", "Thriller"], "formats": ["2D", "3D"], "poster": "linear-gradient(160deg,#f59e0b,#7c2d12 70%)" },
-  { "id": "tides-of-lamu", "title": "Tides of Lamu", "rating": "PG", "runtimeMin": 104, "genres": ["Drama", "Romance"], "formats": ["2D"], "poster": "linear-gradient(160deg,#14b8a6,#164e63 70%)" },
-  { "id": "kilele", "title": "Kilele: Rise of the Mountain", "rating": "PG", "runtimeMin": 97, "genres": ["Animation", "Family"], "formats": ["3D", "2D", "IMAX"], "poster": "linear-gradient(160deg,#84cc16,#14532d 70%)" },
-  { "id": "nairobi-after-dark", "title": "Nairobi After Dark", "rating": "18", "runtimeMin": 126, "genres": ["Crime", "Mystery"], "formats": ["2D"], "poster": "linear-gradient(160deg,#a855f7,#111827 70%)" },
-  { "id": "orbit-zero", "title": "Orbit Zero", "rating": "PG-13", "runtimeMin": 151, "genres": ["Sci-Fi", "Action"], "formats": ["IMAX", "3D"], "poster": "linear-gradient(160deg,#ef4444,#0f172a 70%)" }
+  {
+    "id": "avengers-doomsday",
+    "title": "Avengers: Doomsday",
+    "rating": "PG-13",
+    "runtimeMin": 165,
+    "genres": [
+      "Action",
+      "Sci-Fi"
+    ],
+    "formats": [
+      "3D",
+      "IMAX",
+      "2D"
+    ],
+    "trailerYoutubeId": "qwlSL1219p8",
+    "poster": "linear-gradient(160deg,#16a34a,#111827 70%)",
+    "synopsis": "The Avengers face Doctor Doom in Marvel's next team-up.",
+    "posterUrl": "https://i.ytimg.com/vi/qwlSL1219p8/hqdefault.jpg"
+  },
+  {
+    "id": "dune-part-three",
+    "title": "Dune: Part Three",
+    "rating": "16",
+    "runtimeMin": 150,
+    "genres": [
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "formats": [
+      "IMAX",
+      "2D"
+    ],
+    "trailerYoutubeId": "_k6RThkfv_c",
+    "poster": "linear-gradient(160deg,#d97706,#1c1917 70%)",
+    "synopsis": "Paul Atreides' story continues in Denis Villeneuve's final Dune chapter.",
+    "posterUrl": "https://i.ytimg.com/vi/_k6RThkfv_c/hqdefault.jpg"
+  },
+  {
+    "id": "hunger-games-sunrise-on-the-reaping",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "rating": "16",
+    "runtimeMin": 158,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "formats": [
+      "IMAX",
+      "2D"
+    ],
+    "trailerYoutubeId": "hfocLz1EwnA",
+    "poster": "linear-gradient(160deg,#f97316,#1f2937 70%)",
+    "synopsis": "Haymitch Abernathy's Quarter Quell, 24 years before Katniss.",
+    "posterUrl": "https://i.ytimg.com/vi/hfocLz1EwnA/hqdefault.jpg"
+  },
+  {
+    "id": "spider-man-brand-new-day",
+    "title": "Spider-Man: Brand New Day",
+    "rating": "PG",
+    "runtimeMin": 144,
+    "genres": [
+      "Action",
+      "Adventure"
+    ],
+    "formats": [
+      "3D",
+      "2D"
+    ],
+    "trailerYoutubeId": "aBlsrtxuwss",
+    "poster": "linear-gradient(160deg,#dc2626,#1e3a8a 70%)",
+    "synopsis": "Peter Parker starts over in a world that has forgotten him.",
+    "posterUrl": "https://i.ytimg.com/vi/aBlsrtxuwss/hqdefault.jpg"
+  },
+  {
+    "id": "hexed",
+    "title": "Hexed",
+    "rating": "PG",
+    "runtimeMin": 109,
+    "genres": [
+      "Animation",
+      "Family"
+    ],
+    "formats": [
+      "3D",
+      "2D"
+    ],
+    "trailerYoutubeId": "4qMlKkC9V3M",
+    "poster": "linear-gradient(160deg,#a855f7,#1e1b4b 70%)",
+    "synopsis": "Disney Animation's magical comedy.",
+    "posterUrl": "https://i.ytimg.com/vi/4qMlKkC9V3M/hqdefault.jpg"
+  },
+  {
+    "id": "the-cat-in-the-hat",
+    "title": "The Cat in the Hat",
+    "rating": "PG",
+    "runtimeMin": 91,
+    "genres": [
+      "Animation",
+      "Family"
+    ],
+    "formats": [
+      "3D",
+      "2D"
+    ],
+    "trailerYoutubeId": "V4boBkQL-1w",
+    "poster": "linear-gradient(160deg,#ef4444,#0f172a 70%)",
+    "synopsis": "Dr. Seuss's mischievous cat, animated by Warner Bros.",
+    "posterUrl": "https://i.ytimg.com/vi/V4boBkQL-1w/hqdefault.jpg"
+  },
+  {
+    "id": "focker-in-law",
+    "title": "Focker-In-Law",
+    "rating": "12A",
+    "runtimeMin": 105,
+    "genres": [
+      "Comedy"
+    ],
+    "formats": [
+      "2D"
+    ],
+    "trailerYoutubeId": "vyISuWUWcFs",
+    "poster": "linear-gradient(160deg,#facc15,#422006 70%)",
+    "synopsis": "Greg and Jack are back for another round of in-law chaos.",
+    "posterUrl": "https://i.ytimg.com/vi/vyISuWUWcFs/hqdefault.jpg"
+  },
+  {
+    "id": "ghost-soldier",
+    "title": "Ghost Soldier",
+    "rating": "16",
+    "runtimeMin": 90,
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "formats": [
+      "2D"
+    ],
+    "trailerYoutubeId": "2BhDpIWyOkg",
+    "poster": "linear-gradient(160deg,#64748b,#020617 70%)",
+    "synopsis": "A war thriller starring Jim Caviezel.",
+    "posterUrl": "https://i.ytimg.com/vi/2BhDpIWyOkg/hqdefault.jpg"
+  },
+  {
+    "id": "ramayana-rise-of-a-legend",
+    "title": "Ramayana: Rise of a Legend",
+    "rating": "16",
+    "runtimeMin": 198,
+    "genres": [
+      "Epic",
+      "Drama"
+    ],
+    "formats": [
+      "3D",
+      "2D"
+    ],
+    "language": "Hindi (subtitled)",
+    "trailerYoutubeId": "pmWF2QtyvCI",
+    "poster": "linear-gradient(160deg,#eab308,#7c2d12 70%)",
+    "synopsis": "The Indian epic retold on a grand scale.",
+    "posterUrl": "https://i.ytimg.com/vi/pmWF2QtyvCI/hqdefault.jpg"
+  }
 ]

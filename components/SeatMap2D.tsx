@@ -24,9 +24,10 @@ interface Props {
   focus: string | null;
   heatmap: boolean;
   onSeatClick: (id: string) => void;
+  priceOf?: (row: Hall["rows"][number]) => number;
 }
 
-function SeatMap2D({ hall, scores, picked, recommended, focus, heatmap, onSeatClick }: Props) {
+function SeatMap2D({ hall, scores, picked, recommended, focus, heatmap, onSeatClick, priceOf }: Props) {
   const d = hall.dimensions;
   const layout = useMemo(() => {
     const half = hallHalfWidth(hall);
@@ -117,7 +118,7 @@ function SeatMap2D({ hall, scores, picked, recommended, focus, heatmap, onSeatCl
                   onClick={() => onSeatClick(id)}
                 >
                   <title>
-                    {`${id} · ${row.tier} · ${formatKes(row.priceKes)}${m ? ` · score ${m.score}/100` : ""}${booked ? " · booked" : ""}`}
+                    {`${id} · ${row.tier} · ${formatKes(priceOf ? priceOf(row) : row.priceKes)}${m ? ` · score ${m.score}/100` : ""}${booked ? " · booked" : ""}`}
                   </title>
                   <rect
                     x={sx}

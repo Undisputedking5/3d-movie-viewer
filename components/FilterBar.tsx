@@ -29,7 +29,18 @@ function nextDays(from: string, count: number) {
   });
 }
 
-export default function FilterBar({ filters, movies, today }: { filters: Filters; movies: Movie[]; today: string }) {
+export default function FilterBar({
+  filters,
+  movies,
+  today,
+  availableDates,
+}: {
+  filters: Filters;
+  movies: Movie[];
+  today: string;
+  availableDates: string[];
+}) {
+  const has = new Set(availableDates);
   const router = useRouter();
   const [pending, start] = useTransition();
 
@@ -104,17 +115,21 @@ export default function FilterBar({ filters, movies, today }: { filters: Filters
       </div>
 
       <div className="mt-3 flex gap-1.5 overflow-x-auto pb-1">
-        {nextDays(today, 7).map((d) => (
+        {nextDays(today, 21).map((d) => (
           <button
             key={d.iso}
             onClick={() => update({ date: d.iso })}
-            className={`shrink-0 rounded-full border px-3 py-1 text-xs transition ${
+            title={has.has(d.iso) ? "Listings available" : "No listings published yet"}
+            className={`relative shrink-0 rounded-full border px-3 py-1 text-xs transition ${
               filters.date === d.iso
                 ? "border-amber-400 bg-amber-400/15 text-amber-300"
-                : "border-white/10 text-slate-400 hover:border-white/30 hover:text-slate-200"
+                : has.has(d.iso)
+                  ? "border-white/15 text-slate-200 hover:border-white/40"
+                  : "border-white/5 text-slate-600 hover:text-slate-400"
             }`}
           >
             {d.label}
+            {has.has(d.iso) && <span className="absolute -top-0.5 right-1 h-1.5 w-1.5 rounded-full bg-emerald-400" />}
           </button>
         ))}
       </div>

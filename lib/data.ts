@@ -1,12 +1,12 @@
 import { readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
-import type { Hall, HallFormat, Movie, Showtime } from "./types";
+import type { Hall, Movie, Showtime } from "./types";
 import gardenCity from "@/data/halls/garden-city-imax.json";
 import panari from "@/data/halls/panari-screen-1.json";
 import sarit from "@/data/halls/sarit-screen-1.json";
 import nyali from "@/data/halls/nyali-main-hall.json";
 import moviesJson from "@/data/movies.json";
-import scheduleJson from "@/data/schedule.json";
+import snapshotJson from "@/data/showtimes.json";
 
 export const HALLS = [gardenCity, panari, sarit, nyali] as unknown as Hall[];
 export const MOVIES = moviesJson as Movie[];
@@ -30,20 +30,12 @@ export function movieOf(s: Showtime): Movie {
 }
 export const hallsInCity = (city: string) => HALLS.filter((h) => h.city === city);
 
-interface Slot {
-  hallId: string;
-  movieId: string;
-  format: HallFormat;
-  times: string[];
-  days?: number[];
-}
-
-/** Scraped showtimes (from scripts/scrape_showtimes.py) win over the weekly seed template. */
+/** Scraped showtimes (from scripts/scrape_showtimes.py) win over the bundled snapshot. */
 function scrapedShowtimes(): Showtime[] | null {
   const p = join(process.cwd(), "data", "showtimes.scraped.json");
-  if (!existsSync(p)) return null;
+  if (!existsSync(/*turbopackIgnore: true*/ p)) return null;
   try {
-    const parsed = JSON.parse(readFileSync(p, "utf8"));
+    const parsed = JSON.parse(readFileSync(/*turbopackIgnore: true*/ p, "utf8"));
     if (parsed?.source !== "scraped" || !Array.isArray(parsed.showtimes) || parsed.showtimes.length === 0) return null;
     return parsed.showtimes as Showtime[];
   } catch {
@@ -51,21 +43,23 @@ function scrapedShowtimes(): Showtime[] | null {
   }
 }
 
-function seedShowtimes(date: string): Showtime[] {
-  const day = new Date(`${date}T12:00:00+03:00`).getUTCDay();
-  if (Number.isNaN(day)) return [];
-  return (scheduleJson.slots as Slot[])
-    .filter((s) => !s.days || s.days.includes(day))
-    .flatMap((s) =>
-      s.times.map((time) => ({
-        id: `${s.hallId}_${date}_${time.replace(":", "")}`,
-        hallId: s.hallId,
-        movieId: s.movieId,
-        date,
-        time,
-        format: s.format,
-      })),
-    );
+export const SNAPSHOT = {
+  capturedAt: snapshotJson.capturedAt,
+  showtimes: snapshotJson.showtimes as Showtime[],
+};
+
+function allShowtimes(): { source: "scraped" | "snapshot"; showtimes: Showtime[] } {
+  const scraped = scrapedShowtimes();
+  return scraped ? { source: "scraped", showtimes: scraped } : { source: "snapshot", showtimes: SNAPSHOT.showtimes };
+}
+
+/** Dates (YYYY-MM-DD) that have at least one listing, optionally within a city. */
+export function datesWithShowtimes(city?: string): string[] {
+  const set = new Set<string>();
+  for (const s of allShowtimes().showtimes) {
+    if (!city || getHall(s.hallId)?.city === city) set.add(s.date);
+  }
+  return [...set].sort();
 }
 
 export interface ShowtimeQuery {
@@ -75,10 +69,10 @@ export interface ShowtimeQuery {
   format?: string;
 }
 
-export function findShowtimes(q: ShowtimeQuery): { source: "scraped" | "seed"; showtimes: Showtime[] } {
-  const scraped = scrapedShowtimes();
-  const all = scraped ? scraped.filter((s) => s.date === q.date) : seedShowtimes(q.date);
-  const showtimes = all
+export function findShowtimes(q: ShowtimeQuery): { source: "scraped" | "snapshot"; showtimes: Showtime[] } {
+  const { source, showtimes: every } = allShowtimes();
+  const showtimes = every
+    .filter((s) => s.date === q.date)
     .filter((s) => {
       const hall = getHall(s.hallId);
       if (!hall) return false;
@@ -87,8 +81,8 @@ export function findShowtimes(q: ShowtimeQuery): { source: "scraped" | "seed"; s
       if (q.format && q.format !== "All" && s.format !== q.format) return false;
       return true;
     })
-    .sort((a, b) => a.time.localeCompare(b.time));
-  return { source: scraped ? "scraped" : "seed", showtimes };
+    .sort((a, b) => (a.time || "99").localeCompare(b.time || "99"));
+  return { source, showtimes };
 }
 
 function hash(str: string) {
@@ -109,7 +103,7 @@ export function hallForShow(hall: Hall, showKey?: string): Hall {
     s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
     return s / 4294967296;
   };
-  const evening = /_(1[7-9]|2\d)/.test(showKey) ? 0.12 : 0;
+  const evening = /_(1[7-9]|2\d)\d\d_/.test(showKey) ? 0.12 : 0;
   return {
     ...hall,
     rows: hall.rows.map((row, i) => {

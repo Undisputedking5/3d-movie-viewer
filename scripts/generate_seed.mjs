@@ -102,7 +102,7 @@ const halls = [
     name: "Anga Sky Cinema — Panari Sky Centre",
     hallName: "Screen 1",
     format: "3D",
-    bookingUrl: "https://www.angacinemas.com/",
+    bookingUrl: "https://cinema.angacinemas.com/sky",
     address: "Panari Sky Centre, Mombasa Road, Nairobi",
     seed: 2202,
     baseDensity: 0.1,

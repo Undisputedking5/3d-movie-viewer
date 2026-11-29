@@ -5,6 +5,11 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useMemo, useState } from "react";
 import {
   ArrowLeft,
+  CalendarDays,
+  Clapperboard,
+  Info,
+  Volume2,
+  VolumeX,
   Box,
   Check,
   ExternalLink,
@@ -19,7 +24,7 @@ import {
   Telescope,
   X,
 } from "lucide-react";
-import type { Hall, Movie, Showtime } from "@/lib/types";
+import type { Hall, Movie, Row, Showtime } from "@/lib/types";
 import { findBestBlock, scoreHall } from "@/lib/seatScoring";
 import { findSeat, parsePick } from "@/lib/geometry";
 import { cityName, formatKes } from "@/lib/cities";
@@ -40,6 +45,11 @@ interface Props {
   date: string;
   show: (Showtime & { movie: Movie }) | null;
   otherShows: (Showtime & { movieTitle: string })[];
+  /** The selected movie's listing for the day (may have no time). */
+  listing: Showtime | null;
+  movie: Movie | null;
+  /** Dates this hall has listings for. */
+  dates: string[];
   signedIn: boolean;
 }
 
@@ -60,7 +70,7 @@ function useUrlState() {
   return [sp, set] as const;
 }
 
-export default function HallExplorer({ hall, date, show, otherShows, signedIn }: Props) {
+export default function HallExplorer({ hall, date, show, otherShows, listing, movie, dates, signedIn }: Props) {
   const router = useRouter();
   const [sp, setParams] = useUrlState();
 
@@ -81,6 +91,19 @@ export default function HallExplorer({ hall, date, show, otherShows, signedIn }:
   const focus = focusState && findSeat(hall, focusState) ? focusState : null;
   const [heatmap, setHeatmap] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [trailerOn, setTrailerOn] = useState(true);
+  const [muted, setMuted] = useState(true);
+  const publishedPrice = listing?.priceKes;
+  const priceOf = useCallback(
+    (row: Row) => {
+      if (!publishedPrice) return row.priceKes;
+      return row.tier === "Couple" ? publishedPrice * 2 : row.tier === "VIP" ? Math.round(publishedPrice * 1.5) : publishedPrice;
+    },
+    [publishedPrice],
+  );
+  const priceEstimated = !publishedPrice;
+  const bookingUrl = listing?.bookingUrl ?? hall.bookingUrl;
+  const liveSeatLink = /admit-one\.eu\/seats/.test(bookingUrl);
   const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "error">("idle");
 
   const setPicks = (ids: string[]) => {
@@ -112,7 +135,7 @@ export default function HallExplorer({ hall, date, show, otherShows, signedIn }:
   const focusMetrics = focus ? scores.get(focus) : undefined;
 
   const pickRows = picks.map((id) => ({ id, ...findSeat(hall, id)!, m: scores.get(id)! }));
-  const total = pickRows.reduce((a, p) => a + p.row.priceKes, 0);
+  const total = pickRows.reduce((a, p) => a + priceOf(p.row), 0);
   const avgScore = pickRows.length ? Math.round(pickRows.reduce((a, p) => a + p.m.score, 0) / pickRows.length) : 0;
   const seatsCovered = pickRows.reduce((a, p) => a + (p.seat.span ?? 1), 0);
 
@@ -148,7 +171,8 @@ export default function HallExplorer({ hall, date, show, otherShows, signedIn }:
   };
 
   const goToShow = (s: Showtime) => {
-    const p = new URLSearchParams({ date: s.date, time: s.time, movie: s.movieId, n: String(n), view });
+    const p = new URLSearchParams({ date: s.date, movie: s.movieId, n: String(n), view });
+    if (s.time) p.set("time", s.time);
     router.push(`/${hall.city}/show/${hall.id}?${p}`);
   };
 
@@ -174,17 +198,38 @@ export default function HallExplorer({ hall, date, show, otherShows, signedIn }:
             {hall.name} <span className="text-slate-400">· {hall.hallName}</span>
           </h1>
           <div className="mt-1 flex flex-wrap items-center gap-2 text-sm text-slate-400">
-            <span className="rounded bg-amber-400/15 px-1.5 py-0.5 text-xs font-medium text-amber-300">{hall.format}</span>
-            {show ? (
+            <span className="rounded bg-amber-400/15 px-1.5 py-0.5 text-xs font-medium text-amber-300">{listing?.format ?? hall.format}</span>
+            {movie ? (
               <span>
-                <span className="text-slate-200">{show.movie.title}</span> · {show.date} · {show.time}
+                <span className="text-slate-200">{movie.title}</span> · {date}
+                {show ? ` · ${show.time}` : listing ? " · times on the cinema's site" : ""}
+                {publishedPrice ? ` · ${formatKes(publishedPrice)} per ticket` : ""}
               </span>
             ) : (
-              <span>Pick a showtime to see its availability</span>
+              <span>No listings at this hall on {date}</span>
             )}
           </div>
         </div>
       </div>
+
+      {dates.length > 0 && (
+        <div className="flex items-center gap-1.5 overflow-x-auto pb-1">
+          <CalendarDays size={14} className="shrink-0 text-slate-500" />
+          {dates.map((d) => (
+            <button
+              key={d}
+              onClick={() => router.push(`/${hall.city}/show/${hall.id}?date=${d}&n=${n}&view=${view}${movie ? `&movie=${movie.id}` : ""}`)}
+              className={`shrink-0 rounded-full border px-2.5 py-0.5 text-xs ${
+                d === date ? "border-amber-400 bg-amber-400/15 text-amber-300" : "border-white/10 text-slate-400 hover:text-slate-200"
+              }`}
+            >
+              {new Intl.DateTimeFormat("en-KE", { weekday: "short", day: "numeric", month: "short", timeZone: "Africa/Nairobi" }).format(
+                new Date(`${d}T12:00:00+03:00`),
+              )}
+            </button>
+          ))}
+        </div>
+      )}
 
       {otherShows.length > 0 && (
         <div className="flex gap-1.5 overflow-x-auto pb-1">
@@ -193,12 +238,14 @@ export default function HallExplorer({ hall, date, show, otherShows, signedIn }:
               key={s.id}
               onClick={() => goToShow(s)}
               className={`shrink-0 rounded-lg border px-2.5 py-1 text-xs transition ${
-                show?.id === s.id
+                (show ?? listing)?.id === s.id
                   ? "border-cyan-400 bg-cyan-400/10 text-cyan-200"
                   : "border-white/10 text-slate-400 hover:border-white/30 hover:text-slate-200"
               }`}
             >
-              <span className="font-mono">{s.time}</span> · {s.movieTitle}
+              {s.time && <span className="font-mono">{s.time} · </span>}
+              {s.movieTitle}
+              {s.priceKes ? <span className="ml-1 text-amber-300/80">{formatKes(s.priceKes)}</span> : null}
             </button>
           ))}
         </div>
@@ -272,9 +319,37 @@ export default function HallExplorer({ hall, date, show, otherShows, signedIn }:
         <div className="relative min-h-[420px] overflow-hidden rounded-2xl border border-white/10 bg-ink-950">
           {view === "3d" ? (
             <div className="absolute inset-0">
-              <Cinema3DViewer hall={hall} picked={picked} recommended={recommended} focus={focus} onSeatClick={onSeatClick} />
+              <Cinema3DViewer
+                hall={hall}
+                picked={picked}
+                recommended={recommended}
+                focus={focus}
+                onSeatClick={onSeatClick}
+                trailerId={movie?.trailerYoutubeId}
+                trailerOn={trailerOn}
+                muted={muted}
+              />
               <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start justify-between gap-2 p-3">
-                <div className="pointer-events-auto flex items-center gap-1.5">
+                <div className="pointer-events-auto flex flex-wrap items-center gap-1.5">
+                  {movie?.trailerYoutubeId && (
+                    <>
+                      <button
+                        onClick={() => setTrailerOn((t) => !t)}
+                        className="flex items-center gap-1 rounded-lg bg-black/60 px-2.5 py-1.5 text-xs text-slate-200 backdrop-blur hover:bg-black/80"
+                      >
+                        <Clapperboard size={14} /> {trailerOn ? "Hide trailer" : "Play trailer"}
+                      </button>
+                      {trailerOn && (
+                        <button
+                          onClick={() => setMuted((m) => !m)}
+                          className="flex items-center gap-1 rounded-lg bg-black/60 px-2.5 py-1.5 text-xs text-slate-200 backdrop-blur hover:bg-black/80"
+                          aria-label={muted ? "Unmute trailer" : "Mute trailer"}
+                        >
+                          {muted ? <VolumeX size={14} /> : <Volume2 size={14} />} {muted ? "Sound off" : "Sound on"}
+                        </button>
+                      )}
+                    </>
+                  )}
                   {focus && (
                     <button
                       onClick={() => setFocus(null)}
@@ -290,7 +365,7 @@ export default function HallExplorer({ hall, date, show, otherShows, signedIn }:
               </div>
               {focusInfo && focusMetrics && (
                 <div className="absolute bottom-3 left-3 w-[min(340px,calc(100%-24px))]">
-                  <SeatHud metrics={focusMetrics} row={focusInfo.row} seat={focusInfo.seat} />
+                  <SeatHud metrics={focusMetrics} row={focusInfo.row} seat={focusInfo.seat} price={priceOf(focusInfo.row)} estimated={priceEstimated} />
                 </div>
               )}
               {!focus && (
@@ -310,6 +385,7 @@ export default function HallExplorer({ hall, date, show, otherShows, signedIn }:
                   focus={focus}
                   heatmap={heatmap}
                   onSeatClick={onSeatClick}
+                  priceOf={priceOf}
                 />
               </div>
             </div>
@@ -320,7 +396,7 @@ export default function HallExplorer({ hall, date, show, otherShows, signedIn }:
         <aside className="flex flex-col gap-3">
           <Legend />
           {view === "2d" && focusInfo && focusMetrics && (
-            <SeatHud metrics={focusMetrics} row={focusInfo.row} seat={focusInfo.seat} compact />
+            <SeatHud metrics={focusMetrics} row={focusInfo.row} seat={focusInfo.seat} price={priceOf(focusInfo.row)} estimated={priceEstimated} compact />
           )}
           <div className="rounded-2xl border border-white/10 bg-ink-900/80 p-4">
             <div className="flex items-center justify-between">
@@ -344,7 +420,7 @@ export default function HallExplorer({ hall, date, show, otherShows, signedIn }:
                     </button>
                     <span className="text-xs text-slate-500">{p.row.tier}</span>
                     <span className={`ml-auto font-mono text-xs ${scoreColor(p.m.score)}`}>{p.m.score}</span>
-                    <span className="w-20 text-right text-xs tabular-nums text-slate-300">{formatKes(p.row.priceKes)}</span>
+                    <span className="w-20 text-right text-xs tabular-nums text-slate-300">{formatKes(priceOf(p.row))}</span>
                     <button onClick={() => onSeatClick(p.id)} className="text-slate-500 hover:text-rose-300" aria-label={`Remove ${p.id}`}>
                       <X size={14} />
                     </button>
@@ -358,7 +434,10 @@ export default function HallExplorer({ hall, date, show, otherShows, signedIn }:
                   {seatsCovered} {seatsCovered === 1 ? "person" : "people"} · avg score{" "}
                   <span className={scoreColor(avgScore)}>{avgScore}</span>
                 </span>
-                <span className="font-semibold tabular-nums">{formatKes(total)}</span>
+                <span className="font-semibold tabular-nums">
+                  {priceEstimated ? "≈ " : ""}
+                  {formatKes(total)}
+                </span>
               </div>
             )}
             {seatsCovered > 0 && seatsCovered !== n && (
@@ -368,12 +447,12 @@ export default function HallExplorer({ hall, date, show, otherShows, signedIn }:
             )}
 
             <a
-              href={hall.bookingUrl}
+              href={bookingUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-amber-400 px-4 py-2.5 text-sm font-semibold text-ink-950 hover:bg-amber-300"
             >
-              Book on {hall.name.split(" — ")[0]} <ExternalLink size={15} />
+              {liveSeatLink ? "Pick these seats on Nyali's live seat map" : `Book on ${hall.name.split(" — ")[0]}`} <ExternalLink size={15} />
             </a>
             <p className="mt-2 text-[11px] leading-relaxed text-slate-500">
               Viti254 doesn&apos;t sell tickets. You&apos;ll finish on the cinema&apos;s official site
@@ -382,7 +461,15 @@ export default function HallExplorer({ hall, date, show, otherShows, signedIn }:
                   ; choose <span className="font-mono text-slate-300">{picks.map((s) => s.replace(":", "")).join(", ")}</span> on their seat map
                 </>
               ) : null}
-              . Live availability may differ.
+              .
+            </p>
+            <p className="mt-2 flex gap-1.5 rounded-lg bg-white/5 p-2 text-[11px] leading-relaxed text-slate-400">
+              <Info size={13} className="mt-0.5 shrink-0 text-cyan-400" />
+              <span>
+                Showtimes{publishedPrice ? " and ticket prices" : ""} come from the cinema&apos;s website. Taken seats here are a
+                simulation: the cinemas don&apos;t publish live seat maps for other sites to read, so check real availability on
+                their booking page.{priceEstimated ? " Prices marked ≈ are estimates." : ""}
+              </span>
             </p>
 
             <div className="mt-3 flex gap-2">

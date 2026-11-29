@@ -2,7 +2,9 @@ import Link from "next/link";
 import { ArrowRight, Box, Sparkles } from "lucide-react";
 import FilterBar from "@/components/FilterBar";
 import { cityName, isCity, todayInNairobi } from "@/lib/cities";
-import { findShowtimes, getHall, hallsInCity, movieOf, MOVIES } from "@/lib/data";
+import { datesWithShowtimes, findShowtimes, getHall, hallsInCity, movieOf, MOVIES, SNAPSHOT } from "@/lib/data";
+import { formatKes } from "@/lib/cities";
+import TrailerButton from "@/components/TrailerButton";
 import type { Showtime } from "@/lib/types";
 
 const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
@@ -39,10 +41,12 @@ export default async function Home({ searchParams }: PageProps<"/">) {
         </p>
       </section>
 
-      <FilterBar filters={{ city, date, movie, format }} movies={MOVIES} today={today} />
+      <FilterBar filters={{ city, date, movie, format }} movies={MOVIES} today={today} availableDates={datesWithShowtimes(city)} />
 
       <div className="mt-2 text-right text-[11px] text-slate-500">
-        {source === "seed" ? "Showing sample showtimes" : "Showtimes from the latest scrape"}
+        {source === "snapshot"
+          ? `Listings copied from the cinemas' websites on ${SNAPSHOT.capturedAt}. Always confirm on the cinema's site.`
+          : "Showtimes from the latest scrape"}
       </div>
 
       {cityHalls.length === 0 ? (
@@ -55,7 +59,8 @@ export default async function Home({ searchParams }: PageProps<"/">) {
         </div>
       ) : byHall.size === 0 ? (
         <div className="mt-6 rounded-2xl border border-dashed border-white/10 p-10 text-center text-slate-400">
-          No showtimes match these filters on this date. Try another movie, format or day.
+          No listings for this date with these filters. Cinemas publish their schedule about a week ahead; dates with
+          listings are highlighted in the calendar above.
         </div>
       ) : (
         <div className="mt-4 grid gap-4 lg:grid-cols-2">
@@ -81,31 +86,40 @@ export default async function Home({ searchParams }: PageProps<"/">) {
                     const m = movieOf(ms[0]);
                     return (
                       <div key={movieId} className="flex gap-3">
-                        <div
-                          className="h-16 w-12 shrink-0 rounded-md shadow-inner"
-                          style={{ background: m.poster }}
-                          aria-hidden
-                        />
+                        <TrailerButton movie={m} />
                         <div className="min-w-0">
                           <div className="truncate text-sm font-medium">
                             {m.title}{" "}
                             <span className="text-xs font-normal text-slate-500">
                               {m.rating}
                               {m.runtimeMin ? ` · ${m.runtimeMin} min` : ""}
+                              {m.language ? ` · ${m.language}` : ""}
                             </span>
                           </div>
                           <div className="mt-1.5 flex flex-wrap gap-1.5">
-                            {ms.map((s) => (
-                              <Link
-                                key={s.id}
-                                href={`/${hall.city}/show/${hall.id}?date=${s.date}&time=${s.time}&movie=${s.movieId}&n=2&view=3d`}
-                                title={isPast(s) ? "This showtime has started" : undefined}
-                                className={`rounded-lg border border-white/10 bg-ink-800 px-2.5 py-1 text-sm tabular-nums hover:border-cyan-400/60 hover:text-cyan-300 ${isPast(s) ? "opacity-40 line-through" : ""}`}
-                              >
-                                {s.time}
-                                <span className="ml-1 text-[10px] text-slate-500">{s.format}</span>
-                              </Link>
-                            ))}
+                            {ms.map((s) =>
+                              s.time ? (
+                                <Link
+                                  key={s.id}
+                                  href={`/${hall.city}/show/${hall.id}?date=${s.date}&time=${s.time}&movie=${s.movieId}&n=2&view=3d`}
+                                  title={isPast(s) ? "This showtime has started" : undefined}
+                                  className={`rounded-lg border border-white/10 bg-ink-800 px-2.5 py-1 text-sm tabular-nums hover:border-cyan-400/60 hover:text-cyan-300 ${isPast(s) ? "opacity-40 line-through" : ""}`}
+                                >
+                                  {s.time}
+                                  <span className="ml-1 text-[10px] text-slate-500">{s.format}</span>
+                                  {s.priceKes ? <span className="ml-1 text-[10px] text-amber-300/80">{formatKes(s.priceKes)}</span> : null}
+                                </Link>
+                              ) : (
+                                <Link
+                                  key={s.id}
+                                  href={`/${hall.city}/show/${hall.id}?date=${s.date}&movie=${s.movieId}&n=2&view=3d`}
+                                  className="rounded-lg border border-dashed border-white/15 px-2.5 py-1 text-xs text-slate-300 hover:border-cyan-400/60 hover:text-cyan-300"
+                                  title="This cinema shows times only in its booking page"
+                                >
+                                  {s.format} · showing today · times on cinema site
+                                </Link>
+                              ),
+                            )}
                           </div>
                         </div>
                       </div>

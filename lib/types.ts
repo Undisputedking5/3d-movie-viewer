@@ -57,7 +57,14 @@ export interface Movie {
   runtimeMin: number;
   genres: string[];
   formats: HallFormat[];
-  poster: string; // CSS gradient used as a stand-in poster
+  /** CSS gradient used behind/instead of the poster image. */
+  poster: string;
+  /** Poster image URL, if known. */
+  posterUrl?: string;
+  /** YouTube video id of the official trailer, played on the 3D screen. */
+  trailerYoutubeId?: string;
+  synopsis?: string;
+  language?: string;
 }
 
 export interface Showtime {
@@ -65,8 +72,14 @@ export interface Showtime {
   hallId: string;
   movieId: string;
   date: string; // YYYY-MM-DD
-  time: string; // HH:mm, Africa/Nairobi
+  /** HH:mm, Africa/Nairobi. Empty when the cinema lists the movie for the day but times are only in its booking widget. */
+  time: string;
   format: HallFormat;
+  /** Ticket price published by the cinema for this showing (standard seat). */
+  priceKes?: number;
+  /** Deep link to book this showing (or the movie at this cinema) on the cinema's own site. */
+  bookingUrl?: string;
+  screen?: string;
   /** Present on scraped showtimes whose movie is not in data/movies.json. */
   movieTitle?: string;
 }
