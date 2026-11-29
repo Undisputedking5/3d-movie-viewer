@@ -1,0 +1,1465 @@
+{
+  "id": "nyali-main-hall",
+  "venueId": "nyali-cinemax",
+  "city": "mombasa",
+  "name": "Nyali Cinemax",
+  "hallName": "Main Hall",
+  "format": "3D",
+  "bookingUrl": "https://nyalicinemax.com/",
+  "address": "Nyali Centre, Links Road, Mombasa",
+  "dimensions": {
+    "screenWidthMeters": 14,
+    "screenHeightMeters": 6,
+    "screenCurvature": 0,
+    "screenBottomHeightMeters": 1.1,
+    "distanceFirstRowMeters": 5,
+    "rowSpacingMeters": 1.05,
+    "seatWidthMeters": 0.56,
+    "rowRiseMeters": 0.35
+  },
+  "rows": [
+    {
+      "label": "A",
+      "tier": "Standard",
+      "priceKes": 750,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -5.3
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -4.74
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -4.18
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": -3.35
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -2.52
+        },
+        {
+          "number": 5,
+          "status": "booked",
+          "xOffset": -1.96
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -1.4
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -0.84
+        },
+        {
+          "number": 8,
+          "status": "booked",
+          "xOffset": -0.28
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": 0.28
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": 0.84
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 1.4
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 1.96
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 2.52
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 3.35
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 4.18
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 4.74
+        },
+        {
+          "number": 16,
+          "status": "booked",
+          "xOffset": 5.3
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "tier": "Standard",
+      "priceKes": 750,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -6.28
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -5.72
+        },
+        {
+          "number": 3,
+          "status": "booked",
+          "xOffset": -5.16
+        },
+        {
+          "number": 4,
+          "status": "booked",
+          "xOffset": -4.6
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": -3.77
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -2.94
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -2.38
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.82
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -1.26
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": -0.7
+        },
+        {
+          "number": 10,
+          "status": "booked",
+          "xOffset": -0.14
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 0.42
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 0.98
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 1.54
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.1
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 2.66
+        },
+        {
+          "number": 16,
+          "status": "available",
+          "xOffset": 3.22
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 4.05
+        },
+        {
+          "number": 17,
+          "status": "available",
+          "xOffset": 4.88
+        },
+        {
+          "number": 18,
+          "status": "available",
+          "xOffset": 5.44
+        },
+        {
+          "number": 19,
+          "status": "available",
+          "xOffset": 6
+        },
+        {
+          "number": 20,
+          "status": "available",
+          "xOffset": 6.56
+        }
+      ]
+    },
+    {
+      "label": "C",
+      "tier": "Standard",
+      "priceKes": 750,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -6.42
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -5.86
+        },
+        {
+          "number": 3,
+          "status": "booked",
+          "xOffset": -5.3
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -4.74
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": -3.91
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -3.08
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -2.52
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.96
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -1.4
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": -0.84
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": -0.28
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 0.28
+        },
+        {
+          "number": 12,
+          "status": "booked",
+          "xOffset": 0.84
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 1.4
+        },
+        {
+          "number": 14,
+          "status": "booked",
+          "xOffset": 1.96
+        },
+        {
+          "number": 15,
+          "status": "booked",
+          "xOffset": 2.52
+        },
+        {
+          "number": 16,
+          "status": "available",
+          "xOffset": 3.08
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 3.91
+        },
+        {
+          "number": 17,
+          "status": "booked",
+          "xOffset": 4.74
+        },
+        {
+          "number": 18,
+          "status": "available",
+          "xOffset": 5.3
+        },
+        {
+          "number": 19,
+          "status": "available",
+          "xOffset": 5.86
+        },
+        {
+          "number": 20,
+          "status": "available",
+          "xOffset": 6.42
+        }
+      ]
+    },
+    {
+      "label": "D",
+      "tier": "Standard",
+      "priceKes": 750,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -6.28
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -5.72
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -5.16
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -4.6
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": -3.77
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -2.94
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -2.38
+        },
+        {
+          "number": 7,
+          "status": "booked",
+          "xOffset": -1.82
+        },
+        {
+          "number": 8,
+          "status": "booked",
+          "xOffset": -1.26
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": -0.7
+        },
+        {
+          "number": 10,
+          "status": "booked",
+          "xOffset": -0.14
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 0.42
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 0.98
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 1.54
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.1
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 2.66
+        },
+        {
+          "number": 16,
+          "status": "available",
+          "xOffset": 3.22
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 4.05
+        },
+        {
+          "number": 17,
+          "status": "available",
+          "xOffset": 4.88
+        },
+        {
+          "number": 18,
+          "status": "available",
+          "xOffset": 5.44
+        },
+        {
+          "number": 19,
+          "status": "available",
+          "xOffset": 6
+        },
+        {
+          "number": 20,
+          "status": "available",
+          "xOffset": 6.56
+        }
+      ]
+    },
+    {
+      "label": "E",
+      "tier": "Standard",
+      "priceKes": 750,
+      "seats": [
+        {
+          "number": 1,
+          "status": "booked",
+          "xOffset": -6.42
+        },
+        {
+          "number": 2,
+          "status": "booked",
+          "xOffset": -5.86
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -5.3
+        },
+        {
+          "number": 4,
+          "status": "booked",
+          "xOffset": -4.74
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": -3.91
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -3.08
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -2.52
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.96
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -1.4
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": -0.84
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": -0.28
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 0.28
+        },
+        {
+          "number": 12,
+          "status": "booked",
+          "xOffset": 0.84
+        },
+        {
+          "number": 13,
+          "status": "booked",
+          "xOffset": 1.4
+        },
+        {
+          "number": 14,
+          "status": "booked",
+          "xOffset": 1.96
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 2.52
+        },
+        {
+          "number": 16,
+          "status": "available",
+          "xOffset": 3.08
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 3.91
+        },
+        {
+          "number": 17,
+          "status": "available",
+          "xOffset": 4.74
+        },
+        {
+          "number": 18,
+          "status": "available",
+          "xOffset": 5.3
+        },
+        {
+          "number": 19,
+          "status": "available",
+          "xOffset": 5.86
+        },
+        {
+          "number": 20,
+          "status": "available",
+          "xOffset": 6.42
+        }
+      ]
+    },
+    {
+      "label": "F",
+      "tier": "Standard",
+      "priceKes": 750,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -6.28
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -5.72
+        },
+        {
+          "number": 3,
+          "status": "booked",
+          "xOffset": -5.16
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -4.6
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": -3.77
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -2.94
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -2.38
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.82
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -1.26
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": -0.7
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": -0.14
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 0.42
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 0.98
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 1.54
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.1
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 2.66
+        },
+        {
+          "number": 16,
+          "status": "booked",
+          "xOffset": 3.22
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 4.05
+        },
+        {
+          "number": 17,
+          "status": "available",
+          "xOffset": 4.88
+        },
+        {
+          "number": 18,
+          "status": "available",
+          "xOffset": 5.44
+        },
+        {
+          "number": 19,
+          "status": "available",
+          "xOffset": 6
+        },
+        {
+          "number": 20,
+          "status": "available",
+          "xOffset": 6.56
+        }
+      ]
+    },
+    {
+      "label": "G",
+      "tier": "Standard",
+      "priceKes": 750,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -6.42
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -5.86
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -5.3
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -4.74
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": -3.91
+        },
+        {
+          "number": 5,
+          "status": "booked",
+          "xOffset": -3.08
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -2.52
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.96
+        },
+        {
+          "number": 8,
+          "status": "booked",
+          "xOffset": -1.4
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": -0.84
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": -0.28
+        },
+        {
+          "number": 11,
+          "status": "booked",
+          "xOffset": 0.28
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 0.84
+        },
+        {
+          "number": 13,
+          "status": "booked",
+          "xOffset": 1.4
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 1.96
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 2.52
+        },
+        {
+          "number": 16,
+          "status": "booked",
+          "xOffset": 3.08
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 3.91
+        },
+        {
+          "number": 17,
+          "status": "booked",
+          "xOffset": 4.74
+        },
+        {
+          "number": 18,
+          "status": "available",
+          "xOffset": 5.3
+        },
+        {
+          "number": 19,
+          "status": "booked",
+          "xOffset": 5.86
+        },
+        {
+          "number": 20,
+          "status": "available",
+          "xOffset": 6.42
+        }
+      ]
+    },
+    {
+      "label": "H",
+      "tier": "Standard",
+      "priceKes": 750,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -6.28
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -5.72
+        },
+        {
+          "number": 3,
+          "status": "booked",
+          "xOffset": -5.16
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -4.6
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": -3.77
+        },
+        {
+          "number": 5,
+          "status": "booked",
+          "xOffset": -2.94
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -2.38
+        },
+        {
+          "number": 7,
+          "status": "booked",
+          "xOffset": -1.82
+        },
+        {
+          "number": 8,
+          "status": "booked",
+          "xOffset": -1.26
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": -0.7
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": -0.14
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 0.42
+        },
+        {
+          "number": 12,
+          "status": "booked",
+          "xOffset": 0.98
+        },
+        {
+          "number": 13,
+          "status": "booked",
+          "xOffset": 1.54
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.1
+        },
+        {
+          "number": 15,
+          "status": "booked",
+          "xOffset": 2.66
+        },
+        {
+          "number": 16,
+          "status": "available",
+          "xOffset": 3.22
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 4.05
+        },
+        {
+          "number": 17,
+          "status": "available",
+          "xOffset": 4.88
+        },
+        {
+          "number": 18,
+          "status": "booked",
+          "xOffset": 5.44
+        },
+        {
+          "number": 19,
+          "status": "available",
+          "xOffset": 6
+        },
+        {
+          "number": 20,
+          "status": "available",
+          "xOffset": 6.56
+        }
+      ]
+    },
+    {
+      "label": "I",
+      "tier": "Standard",
+      "priceKes": 750,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -6.42
+        },
+        {
+          "number": 2,
+          "status": "booked",
+          "xOffset": -5.86
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -5.3
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -4.74
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": -3.91
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -3.08
+        },
+        {
+          "number": 6,
+          "status": "booked",
+          "xOffset": -2.52
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.96
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -1.4
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": -0.84
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": -0.28
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 0.28
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 0.84
+        },
+        {
+          "number": 13,
+          "status": "booked",
+          "xOffset": 1.4
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 1.96
+        },
+        {
+          "number": 15,
+          "status": "booked",
+          "xOffset": 2.52
+        },
+        {
+          "number": 16,
+          "status": "booked",
+          "xOffset": 3.08
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 3.91
+        },
+        {
+          "number": 17,
+          "status": "available",
+          "xOffset": 4.74
+        },
+        {
+          "number": 18,
+          "status": "booked",
+          "xOffset": 5.3
+        },
+        {
+          "number": 19,
+          "status": "available",
+          "xOffset": 5.86
+        },
+        {
+          "number": 20,
+          "status": "available",
+          "xOffset": 6.42
+        }
+      ]
+    },
+    {
+      "label": "J",
+      "tier": "Standard",
+      "priceKes": 750,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -6.28
+        },
+        {
+          "number": 2,
+          "status": "booked",
+          "xOffset": -5.72
+        },
+        {
+          "number": 3,
+          "status": "booked",
+          "xOffset": -5.16
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -4.6
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": -3.77
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -2.94
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -2.38
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.82
+        },
+        {
+          "number": 8,
+          "status": "booked",
+          "xOffset": -1.26
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": -0.7
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": -0.14
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 0.42
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 0.98
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 1.54
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.1
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 2.66
+        },
+        {
+          "number": 16,
+          "status": "booked",
+          "xOffset": 3.22
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 4.05
+        },
+        {
+          "number": 17,
+          "status": "booked",
+          "xOffset": 4.88
+        },
+        {
+          "number": 18,
+          "status": "available",
+          "xOffset": 5.44
+        },
+        {
+          "number": 19,
+          "status": "available",
+          "xOffset": 6
+        },
+        {
+          "number": 20,
+          "status": "available",
+          "xOffset": 6.56
+        }
+      ]
+    },
+    {
+      "label": "K",
+      "tier": "Standard",
+      "priceKes": 750,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -6.42
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -5.86
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -5.3
+        },
+        {
+          "number": 4,
+          "status": "booked",
+          "xOffset": -4.74
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": -3.91
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -3.08
+        },
+        {
+          "number": 6,
+          "status": "booked",
+          "xOffset": -2.52
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.96
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -1.4
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": -0.84
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": -0.28
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 0.28
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 0.84
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 1.4
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 1.96
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 2.52
+        },
+        {
+          "number": 16,
+          "status": "available",
+          "xOffset": 3.08
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 3.91
+        },
+        {
+          "number": 17,
+          "status": "available",
+          "xOffset": 4.74
+        },
+        {
+          "number": 18,
+          "status": "available",
+          "xOffset": 5.3
+        },
+        {
+          "number": 19,
+          "status": "available",
+          "xOffset": 5.86
+        },
+        {
+          "number": 20,
+          "status": "available",
+          "xOffset": 6.42
+        }
+      ]
+    },
+    {
+      "label": "L",
+      "tier": "VIP",
+      "priceKes": 1200,
+      "seatWidthMeters": 0.78,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -6.03
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -5.25
+        },
+        {
+          "number": 3,
+          "status": "booked",
+          "xOffset": -4.47
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": -3.53
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -2.59
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -1.81
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -1.03
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -0.25
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": 0.53
+        },
+        {
+          "number": 9,
+          "status": "booked",
+          "xOffset": 1.31
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": 2.09
+        },
+        {
+          "number": 11,
+          "status": "booked",
+          "xOffset": 2.87
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 3.81
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 4.75
+        },
+        {
+          "number": 13,
+          "status": "booked",
+          "xOffset": 5.53
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 6.31
+        }
+      ]
+    },
+    {
+      "label": "M",
+      "tier": "VIP",
+      "priceKes": 1200,
+      "seatWidthMeters": 0.78,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -6.17
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -5.39
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -4.61
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": -3.67
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -2.73
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -1.95
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -1.17
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -0.39
+        },
+        {
+          "number": 8,
+          "status": "booked",
+          "xOffset": 0.39
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": 1.17
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": 1.95
+        },
+        {
+          "number": 11,
+          "status": "booked",
+          "xOffset": 2.73
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 3.67
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 4.61
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 5.39
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 6.17
+        }
+      ]
+    }
+  ]
+}
