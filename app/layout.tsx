@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import "@fontsource-variable/plus-jakarta-sans";
 import "./globals.css";
 import Providers from "@/components/Providers";
 import Header from "@/components/Header";
@@ -16,9 +17,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Providers>
           <Header />
           <main className="flex-1 flex flex-col">{children}</main>
-          <footer className="border-t border-white/5 px-4 py-6 text-center text-xs text-slate-500">
-            Viti254 is an independent seat-preview tool, not affiliated with any cinema. Showtimes are copied from the cinemas&apos;
-            public listings; hall layouts are approximations and taken seats are simulated. Book on each cinema&apos;s own website.
+          <footer className="mt-16 border-t border-white/5">
+            <div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-8 text-xs text-zinc-500 sm:flex-row sm:items-center sm:justify-between">
+              <span className="font-semibold text-zinc-300">
+                Viti<span className="text-cyan-400">254</span>
+              </span>
+              <span className="max-w-3xl leading-relaxed sm:text-right">
+                An independent seat-preview tool, not affiliated with any cinema. Showtimes are copied from the cinemas&apos;
+                public listings; hall layouts are approximations and taken seats are simulated. Book on each cinema&apos;s own
+                website.
+              </span>
+            </div>
           </footer>
         </Providers>
       </body>

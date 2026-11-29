@@ -55,8 +55,8 @@ function SeatMap2D({ hall, scores, picked, recommended, focus, heatmap, onSeatCl
     >
       <defs>
         <linearGradient id="screenGlow" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#67e8f9" stopOpacity="0.35" />
-          <stop offset="1" stopColor="#67e8f9" stopOpacity="0" />
+          <stop offset="0" stopColor="#fef3c7" stopOpacity="0.35" />
+          <stop offset="1" stopColor="#fef3c7" stopOpacity="0" />
         </linearGradient>
       </defs>
       <path
@@ -65,12 +65,12 @@ function SeatMap2D({ hall, scores, picked, recommended, focus, heatmap, onSeatCl
       />
       <path
         d={`M ${cx - sw / 2} ${screenY} Q ${cx} ${screenY + bow * 2} ${cx + sw / 2} ${screenY}`}
-        stroke="#a5f3fc"
+        stroke="#fafafa"
         strokeWidth={4}
         strokeLinecap="round"
         fill="none"
       />
-      <text x={cx} y={screenY - 9} textAnchor="middle" fontSize={10} letterSpacing={4} fill="#94a3b8">
+      <text x={cx} y={screenY - 9} textAnchor="middle" fontSize={10} letterSpacing={4} fill="#a1a1aa">
         {d.screenCurvature > 0 ? "CURVED " : ""}SCREEN · {d.screenWidthMeters}m
       </text>
 
@@ -82,10 +82,10 @@ function SeatMap2D({ hall, scores, picked, recommended, focus, heatmap, onSeatCl
         const maxX = Math.max(...real.map((s) => s.xOffset + ((s.span ?? 1) * w) / 2));
         return (
           <g key={row.label} role="row">
-            <text x={cx + minX * PX - 10} y={y + SEAT_H / 2 + 4} textAnchor="end" fontSize={11} fill="#64748b" fontWeight={600}>
+            <text x={cx + minX * PX - 10} y={y + SEAT_H / 2 + 4} textAnchor="end" fontSize={11} fill="#71717a" fontWeight={600}>
               {row.label}
             </text>
-            <text x={cx + maxX * PX + 10} y={y + SEAT_H / 2 + 4} fontSize={11} fill="#64748b" fontWeight={600}>
+            <text x={cx + maxX * PX + 10} y={y + SEAT_H / 2 + 4} fontSize={11} fill="#71717a" fontWeight={600}>
               {row.label}
             </text>
             {row.seats.map((s, k) => {
@@ -98,16 +98,16 @@ function SeatMap2D({ hall, scores, picked, recommended, focus, heatmap, onSeatCl
               const isRec = recommended.has(id);
               const booked = s.status === "booked";
               const fill = booked
-                ? "#273142"
+                ? "#232327"
                 : isPicked
-                  ? "#f59e0b"
+                  ? "#10b981"
                   : isRec
-                    ? "#22d3ee"
+                    ? "#f59e0b"
                     : heatmap && m
                       ? heat(m.score)
-                      : "#059669";
+                      : "#a3343d";
               const stroke =
-                id === focus ? "#ffffff" : row.tier === "VIP" ? "#fcd34d" : row.tier === "Couple" ? "#f472b6" : "transparent";
+                id === focus ? "#ffffff" : row.tier === "VIP" ? "#fde68a" : row.tier === "Couple" ? "#f9a8d4" : "transparent";
               return (
                 <g
                   key={k}
@@ -139,7 +139,7 @@ function SeatMap2D({ hall, scores, picked, recommended, focus, heatmap, onSeatCl
                       y={y + SEAT_H / 2 + 3}
                       textAnchor="middle"
                       fontSize={8.5}
-                      fill={booked ? "#64748b" : "#0b0d14"}
+                      fill={booked ? "#52525b" : isPicked || isRec ? "#09090b" : "#fde2e2"}
                       fontWeight={600}
                       pointerEvents="none"
                     >
