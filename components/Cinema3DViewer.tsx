@@ -20,14 +20,17 @@ export interface Cinema3DViewerProps {
 }
 
 const COLORS = {
-  booked: new THREE.Color("#3b4557"),
-  available: new THREE.Color("#10b981"),
-  vip: new THREE.Color("#14b8a6"),
-  couple: new THREE.Color("#2dd4bf"),
-  recommended: new THREE.Color("#22d3ee"),
-  picked: new THREE.Color("#f59e0b"),
-  focus: new THREE.Color("#fde047"),
+  booked: new THREE.Color("#4a1418"),
+  available: new THREE.Color("#a3222c"),
+  vip: new THREE.Color("#8c1d3a"),
+  couple: new THREE.Color("#9b1d45"),
+  recommended: new THREE.Color("#f59e0b"),
+  picked: new THREE.Color("#10b981"),
+  focus: new THREE.Color("#6ee7b7"),
 };
+
+const PEOPLE = ["#1f2937", "#3f2a1d", "#27303f", "#4b1d1d", "#1e3a2f", "#3b2f4a", "#2b2b2b", "#5b4636"].map((c) => new THREE.Color(c));
+const SKIN = ["#3b2416", "#5a3825", "#7a4e33", "#2e1b10", "#8d5b3d"].map((c) => new THREE.Color(c));
 
 interface SeatInstance {
   id: string;
@@ -35,6 +38,7 @@ interface SeatInstance {
   y: number;
   z: number;
   width: number;
+  span: number;
   tier: string;
   status: string;
 }
@@ -47,7 +51,7 @@ function useSeatInstances(hall: Hall) {
       for (const s of row.seats) {
         if (s.number == null) continue;
         const p = seatPose(hall, i, s);
-        out.push({ id: seatId(row.label, s.number), x: p.x, y: p.floorY, z: p.z, width: w * (s.span ?? 1), tier: row.tier, status: s.status });
+        out.push({ id: seatId(row.label, s.number), x: p.x, y: p.floorY, z: p.z, width: w * (s.span ?? 1), span: s.span ?? 1, tier: row.tier, status: s.status });
       }
     });
     return out;
@@ -57,11 +61,12 @@ function useSeatInstances(hall: Hall) {
 /** One merged chair mesh, 1m wide (scaled per instance), facing the screen (-z). */
 function makeChairGeometry() {
   const parts = [
-    new THREE.BoxGeometry(0.86, 0.14, 0.5).translate(0, 0.44, 0.02), // cushion
-    new THREE.BoxGeometry(0.86, 0.66, 0.1).translate(0, 0.78, 0.28).rotateX(0), // backrest
-    new THREE.BoxGeometry(0.07, 0.24, 0.52).translate(-0.46, 0.6, 0.03), // arm L
-    new THREE.BoxGeometry(0.07, 0.24, 0.52).translate(0.46, 0.6, 0.03), // arm R
-    new THREE.BoxGeometry(0.6, 0.36, 0.3).translate(0, 0.18, 0.08), // base
+    new THREE.BoxGeometry(0.84, 0.16, 0.52, 2, 1, 2).translate(0, 0.45, 0.02), // cushion
+    new THREE.BoxGeometry(0.84, 0.72, 0.16, 2, 2, 1).translate(0, 0.86, 0.3), // backrest
+    new THREE.CylinderGeometry(0.42, 0.42, 0.16, 20).rotateX(Math.PI / 2).scale(1, 0.26, 1).translate(0, 1.22, 0.3), // rounded top
+    new THREE.BoxGeometry(0.08, 0.26, 0.56).translate(-0.45, 0.62, 0.04), // arm L
+    new THREE.BoxGeometry(0.08, 0.26, 0.56).translate(0.45, 0.62, 0.04), // arm R
+    new THREE.BoxGeometry(0.6, 0.38, 0.3).translate(0, 0.19, 0.08), // base
   ];
   const g = mergeGeometries(parts)!;
   parts.forEach((p) => p.dispose());
@@ -128,13 +133,13 @@ const Seats = memo(function Seats({ hall, picked, recommended, focus, onSeatClic
         onPointerOut={() => setHover(null)}
       >
         <instancedBufferAttribute attach="instanceColor" args={[colorArray, 3]} />
-        <meshStandardMaterial roughness={0.65} metalness={0.05} />
+        <meshStandardMaterial roughness={0.85} metalness={0} />
       </instancedMesh>
       {hovered && hovered.id !== focus && (
         <Html position={[hovered.x, hovered.y + 1.3, hovered.z]} center zIndexRange={[20, 0]} style={{ pointerEvents: "none" }}>
-          <div className="whitespace-nowrap rounded-md bg-black/80 px-2 py-0.5 font-mono text-xs text-white">
+          <div className="whitespace-nowrap rounded-full bg-black/80 px-2.5 py-1 text-xs font-bold text-white">
             {hovered.id.replace(":", "")}
-            {hovered.status === "booked" ? " · booked" : ""}
+            {hovered.status === "booked" ? " · sold" : ""}
           </div>
         </Html>
       )}
@@ -142,20 +147,100 @@ const Seats = memo(function Seats({ hall, picked, recommended, focus, onSeatClic
   );
 });
 
+
+/** Simple seated silhouettes in sold seats, so the hall reads as a real, partly full audience. */
+const Audience = memo(function Audience({ hall }: { hall: Hall }) {
+  const seats = useSeatInstances(hall);
+  const people = useMemo(() => {
+    const out: { x: number; y: number; z: number; k: number }[] = [];
+    let k = 0;
+    for (const s of seats) {
+      if (s.status !== "booked") continue;
+      const step = s.width / s.span;
+      for (let i = 0; i < s.span; i++) out.push({ x: s.x - s.width / 2 + step * (i + 0.5), y: s.y, z: s.z, k: k++ });
+    }
+    return out;
+  }, [seats]);
+  const bodyRef = useRef<THREE.InstancedMesh>(null);
+  const headRef = useRef<THREE.InstancedMesh>(null);
+  const bodyGeo = useMemo(() => new THREE.CapsuleGeometry(0.19, 0.36, 4, 10), []);
+  const headGeo = useMemo(() => new THREE.SphereGeometry(0.115, 14, 10), []);
+
+  useLayoutEffect(() => {
+    const body = bodyRef.current;
+    const head = headRef.current;
+    if (!body || !head) return;
+    const m = new THREE.Matrix4();
+    const q = new THREE.Quaternion();
+    const v = new THREE.Vector3();
+    const sc = new THREE.Vector3();
+    people.forEach((p, i) => {
+      // Small per-person variation in height, width and lean.
+      const r = Math.sin(p.k * 12.9898 + p.x * 3.1) * 0.5 + 0.5;
+      const lean = (r - 0.5) * 0.08;
+      sc.set(1.15 + r * 0.15, 1, 0.75);
+      v.set(p.x + lean, p.y + 0.86 + r * 0.06, p.z + 0.12);
+      m.compose(v, q, sc);
+      body.setMatrixAt(i, m);
+      body.setColorAt(i, PEOPLE[p.k % PEOPLE.length]);
+      sc.set(1, 1.08, 1);
+      v.set(p.x + lean * 1.6, p.y + 1.36 + r * 0.08, p.z + 0.08);
+      m.compose(v, q, sc);
+      head.setMatrixAt(i, m);
+      head.setColorAt(i, SKIN[(p.k * 7) % SKIN.length]);
+    });
+    for (const mesh of [body, head]) {
+      mesh.count = people.length;
+      mesh.instanceMatrix.needsUpdate = true;
+      if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+      mesh.computeBoundingSphere();
+    }
+  }, [people]);
+
+  if (people.length === 0) return null;
+  return (
+    <>
+      <instancedMesh ref={bodyRef} args={[bodyGeo, undefined, people.length]} raycast={() => null}>
+        <meshStandardMaterial roughness={0.95} />
+      </instancedMesh>
+      <instancedMesh ref={headRef} args={[headGeo, undefined, people.length]} raycast={() => null}>
+        <meshStandardMaterial roughness={0.8} />
+      </instancedMesh>
+    </>
+  );
+});
+
+function glowTexture() {
+  const c = document.createElement("canvas");
+  c.width = 64;
+  c.height = 256;
+  const ctx = c.getContext("2d")!;
+  const g = ctx.createRadialGradient(32, 128, 2, 32, 128, 128);
+  g.addColorStop(0, "rgba(255,214,150,1)");
+  g.addColorStop(0.18, "rgba(255,170,90,0.55)");
+  g.addColorStop(0.5, "rgba(200,100,40,0.12)");
+  g.addColorStop(1, "rgba(0,0,0,0)");
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, 64, 256);
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+
 function labelTexture(text: string) {
   const c = document.createElement("canvas");
   c.width = 128;
   c.height = 128;
   const ctx = c.getContext("2d")!;
-  ctx.fillStyle = "rgba(15,23,42,0.85)";
+  ctx.fillStyle = "rgba(10,8,8,0.8)";
   ctx.beginPath();
   ctx.roundRect(14, 14, 100, 100, 22);
   ctx.fill();
-  ctx.strokeStyle = "rgba(103,232,249,0.6)";
+  ctx.strokeStyle = "rgba(255,255,255,0.25)";
   ctx.lineWidth = 5;
   ctx.stroke();
-  ctx.fillStyle = "#e2e8f0";
-  ctx.font = "bold 64px system-ui, sans-serif";
+  ctx.fillStyle = "#f4f4f5";
+  ctx.font = "800 62px 'Plus Jakarta Sans Variable', system-ui, sans-serif";
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
   ctx.fillText(text, 64, 68);
@@ -196,49 +281,19 @@ const screenVertex = /* glsl */ `
   void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }
 `;
 
-// Animated test frame: SMPTE-like bars, a centre target, safe-area guides and a slow scan sweep.
+// Idle picture between trailers: a soft, slowly breathing projector glow with a faint grain.
 const screenFragment = /* glsl */ `
   uniform float uTime;
   uniform float uAspect;
   varying vec2 vUv;
-  float line(float d, float w) { return 1.0 - smoothstep(0.0, w, abs(d)); }
+  float hash(vec2 p) { return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
   void main() {
-    vec2 uv = vUv;
-    vec2 p = (uv - 0.5) * vec2(uAspect, 1.0);
-    vec3 col = mix(vec3(0.02, 0.05, 0.10), vec3(0.04, 0.10, 0.18), uv.y);
-
-    // colour bars band
-    if (uv.y > 0.38 && uv.y < 0.62) {
-      float i = floor(uv.x * 7.0);
-      vec3 bars[7];
-      bars[0] = vec3(0.75); bars[1] = vec3(0.75,0.75,0.0); bars[2] = vec3(0.0,0.75,0.75);
-      bars[3] = vec3(0.0,0.75,0.0); bars[4] = vec3(0.75,0.0,0.75); bars[5] = vec3(0.75,0.0,0.0);
-      bars[6] = vec3(0.0,0.0,0.75);
-      for (int k = 0; k < 7; k++) if (float(k) == i) col = bars[k] * 0.55;
-    }
-    // fine grid
-    vec2 g = abs(fract(p * 8.0) - 0.5);
-    col += vec3(0.25, 0.6, 0.7) * 0.10 * (line(g.x, 0.02) + line(g.y, 0.02));
-    // centre target
-    float r = length(p);
-    col += vec3(0.6, 0.95, 1.0) * (line(r - 0.32, 0.004) + line(r - 0.16, 0.003)) * 0.9;
-    col += vec3(0.6, 0.95, 1.0) * (line(p.x, 0.002) * step(r, 0.36) + line(p.y, 0.002) * step(r, 0.36)) * 0.8;
-    // safe-area guides (90% / 80%)
-    vec2 a = abs(uv - 0.5);
-    float safe90 = line(max(a.x, a.y * 1.0) - 0.45, 0.002);
-    float safe80 = line(max(a.x, a.y) - 0.40, 0.0015);
-    col += vec3(1.0, 0.75, 0.25) * (safe90 * 0.7 + safe80 * 0.35);
-    // corner ticks
-    col += vec3(0.9) * line(a.x - 0.495, 0.004) * step(0.45, a.y);
-    col += vec3(0.9) * line(a.y - 0.49, 0.006) * step(0.45, a.x);
-    // scanning sweep
-    float sweep = fract(uTime * 0.08);
-    col += vec3(0.2, 0.8, 1.0) * 0.25 * exp(-pow((uv.x - sweep) * 60.0, 2.0));
-    // pulse in the centre
-    col += vec3(0.95, 0.7, 0.2) * 0.35 * (1.0 - smoothstep(0.0, 0.03 + 0.01 * sin(uTime * 2.0), r));
-    // vignette
-    col *= 0.85 + 0.15 * (1.0 - r);
-    gl_FragColor = vec4(col * 1.15, 1.0);
+    vec2 p = (vUv - 0.5) * vec2(uAspect, 1.0);
+    float r = length(p * vec2(0.55, 1.0));
+    vec3 col = mix(vec3(0.11, 0.10, 0.12), vec3(0.03, 0.03, 0.04), smoothstep(0.0, 0.9, r));
+    col += vec3(0.20, 0.16, 0.12) * (0.55 + 0.45 * sin(uTime * 0.6)) * exp(-r * r * 6.0);
+    col += (hash(vUv * 900.0 + floor(uTime * 24.0)) - 0.5) * 0.025;
+    gl_FragColor = vec4(col, 1.0);
   }
 `;
 
@@ -279,7 +334,7 @@ function Screen({ hall }: { hall: Hall }) {
         <planeGeometry args={[d.screenWidthMeters + 0.8, d.screenHeightMeters + 0.8]} />
         <meshBasicMaterial color="#020203" />
       </mesh>
-      <pointLight position={[0, 0, 3]} intensity={18} distance={30} color="#7dd3fc" decay={1.4} />
+      <pointLight position={[0, 0, 3]} intensity={14} distance={30} color="#e8e4ff" decay={1.4} />
     </group>
   );
 }
@@ -344,6 +399,8 @@ function Room({ hall }: { hall: Hall }) {
   const ceil = Math.max(d.screenBottomHeightMeters + d.screenHeightMeters + 1.6, topRow + 3.6);
   const len = zBack + 1.5;
   const zMid = len / 2 - 1.5;
+  const glow = useMemo(() => glowTexture(), []);
+  useEffect(() => () => glow.dispose(), [glow]);
 
   const aisleXs = useMemo(() => {
     const xs = new Set<number>();
@@ -351,20 +408,33 @@ function Room({ hall }: { hall: Hall }) {
     return [...xs];
   }, [hall]);
 
+  // Wall lights every ~2.4 m down both sides; the wall panels between them catch the glow.
   const sconceZs = useMemo(() => {
     const out: number[] = [];
-    for (let z = 2; z < zBack - 1; z += 3.2) out.push(z);
+    for (let z = 1.2; z < zBack - 0.6; z += 2.4) out.push(z);
     return out;
   }, [zBack]);
+  // Ceiling downlights in a loose grid.
+  const downlights = useMemo(() => {
+    const out: [number, number][] = [];
+    for (let z = 2; z < zBack - 0.5; z += 3) for (let x = -half + 2; x <= half - 2; x += Math.max(2.6, (half * 2 - 4) / 5)) out.push([x, z]);
+    return out;
+  }, [zBack, half]);
+  const sconceY = (z: number) => {
+    const rowsBehind = Math.max(0, Math.min(n - 1, Math.round((z - zFirst) / d.rowSpacingMeters)));
+    return (z > zFirst ? rowsBehind * d.rowRiseMeters : 0) + 2.1;
+  };
+  const sh = d.screenHeightMeters;
+  const cy = screenCentreY(hall);
 
   return (
     <group>
       {/* front floor */}
-      <mesh position={[0, -0.25, (zFirst - d.rowSpacingMeters / 2 - 1.5) / 2]} receiveShadow>
+      <mesh position={[0, -0.25, (zFirst - d.rowSpacingMeters / 2 - 1.5) / 2]}>
         <boxGeometry args={[half * 2, 0.5, zFirst - d.rowSpacingMeters / 2 + 1.5]} />
-        <meshStandardMaterial color="#141221" roughness={0.95} />
+        <meshStandardMaterial color="#1a0e0e" roughness={1} />
       </mesh>
-      {/* stadium steps */}
+      {/* stadium steps (carpet) */}
       {hall.rows.map((_, i) => {
         const y = i * d.rowRiseMeters;
         const z = zFirst + i * d.rowSpacingMeters;
@@ -373,63 +443,82 @@ function Room({ hall }: { hall: Hall }) {
           <group key={i}>
             <mesh position={[0, (y - 0.5) / 2, z + (depth - d.rowSpacingMeters) / 2]}>
               <boxGeometry args={[half * 2, y + 0.5, depth]} />
-              <meshStandardMaterial color={i % 2 ? "#1a1729" : "#1d1a2e"} roughness={0.95} />
+              <meshStandardMaterial color={i % 2 ? "#1c1012" : "#201214"} roughness={1} />
             </mesh>
-            {/* aisle step lights on each riser */}
             {aisleXs.map((x) => (
               <mesh key={x} position={[x, y - 0.03, z - d.rowSpacingMeters / 2 - 0.001]}>
-                <planeGeometry args={[0.7, 0.025]} />
-                <meshBasicMaterial color="#fbbf24" toneMapped={false} />
+                <planeGeometry args={[0.6, 0.02]} />
+                <meshBasicMaterial color="#ffb347" toneMapped={false} />
               </mesh>
             ))}
           </group>
         );
       })}
-      {/* side walls */}
+      {/* side walls with vertical panels and warm sconces */}
       {[-1, 1].map((side) => (
         <group key={side}>
           <mesh position={[side * half, ceil / 2 - 0.5, zMid]}>
             <boxGeometry args={[0.2, ceil + 1, len]} />
-            <meshStandardMaterial color="#17142a" roughness={0.9} />
+            <meshStandardMaterial color="#2a1a15" roughness={0.9} />
           </mesh>
-          {/* acoustic panels */}
           {sconceZs.map((z) => (
-            <mesh key={z} position={[side * (half - 0.11), ceil * 0.55, z + 1.6]}>
-              <boxGeometry args={[0.04, ceil * 0.6, 2.6]} />
-              <meshStandardMaterial color="#231d3b" roughness={1} />
+            <mesh key={`p${z}`} position={[side * (half - 0.12), ceil / 2, z + 1.2]} rotation={[0, (side * Math.PI) / 18, 0]}>
+              <boxGeometry args={[0.06, ceil, 2.1]} />
+              <meshStandardMaterial color="#33201a" roughness={0.75} />
             </mesh>
           ))}
-          {/* warm sconces */}
           {sconceZs.map((z) => (
-            <mesh key={`s${z}`} position={[side * (half - 0.12), Math.min(3.2, ceil - 1), z]}>
-              <boxGeometry args={[0.05, 0.5, 0.18]} />
-              <meshBasicMaterial color="#fcd34d" toneMapped={false} />
-            </mesh>
+            <group key={`s${z}`} position={[side * (half - 0.17), sconceY(z), z]}>
+              <mesh>
+                <boxGeometry args={[0.04, 0.42, 0.06]} />
+                <meshBasicMaterial color="#ffd9a0" toneMapped={false} />
+              </mesh>
+              <mesh position={[-side * 0.03, 0, 0]} rotation={[0, (-side * Math.PI) / 2, 0]}>
+                <planeGeometry args={[0.7, 2.6]} />
+                <meshBasicMaterial map={glow} transparent blending={THREE.AdditiveBlending} depthWrite={false} toneMapped={false} />
+              </mesh>
+            </group>
           ))}
         </group>
       ))}
       {sconceZs
         .filter((_, i) => i % 2 === 0)
-        .flatMap((z) => [-1, 1].map((side) => (
-          <pointLight key={`${side}${z}`} position={[side * (half - 0.6), Math.min(3.2, ceil - 1), z]} intensity={3} distance={7} color="#fbbf24" decay={1.6} />
-        )))}
-      {/* back wall, ceiling, front wall */}
+        .flatMap((z) =>
+          [-1, 1].map((side) => (
+            <pointLight key={`${side}${z}`} position={[side * (half - 0.7), sconceY(z), z]} intensity={2.2} distance={6} color="#ffad5c" decay={1.5} />
+          )),
+        )}
+      {/* curtains either side of the screen */}
+      {[-1, 1].map((side) => (
+        <mesh key={`c${side}`} position={[side * (d.screenWidthMeters / 2 + 0.9), cy, -0.15]}>
+          <boxGeometry args={[1.2, sh + 2.4, 0.2, 12, 1, 1]} />
+          <meshStandardMaterial color="#5a0f16" roughness={0.9} />
+        </mesh>
+      ))}
+      {/* back wall + projector window */}
       <mesh position={[0, ceil / 2 - 0.5, zBack + 0.1]}>
         <boxGeometry args={[half * 2, ceil + 1, 0.2]} />
-        <meshStandardMaterial color="#120f20" />
+        <meshStandardMaterial color="#1d1210" />
       </mesh>
-      {/* projector booth window */}
       <mesh position={[0, topRow + 2.4, zBack - 0.01]}>
-        <planeGeometry args={[1.2, 0.5]} />
-        <meshBasicMaterial color="#e0f2fe" toneMapped={false} />
+        <planeGeometry args={[1.2, 0.4]} />
+        <meshBasicMaterial color="#fff4e0" toneMapped={false} />
       </mesh>
+      {/* ceiling + downlights */}
       <mesh position={[0, ceil, zMid]} rotation={[Math.PI / 2, 0, 0]}>
         <planeGeometry args={[half * 2, len]} />
-        <meshStandardMaterial color="#0c0a16" side={THREE.DoubleSide} />
+        <meshStandardMaterial color="#1a1210" side={THREE.DoubleSide} />
       </mesh>
+      {downlights.map(([x, z]) => (
+        <mesh key={`d${x}${z}`} position={[x, ceil - 0.01, z]} rotation={[Math.PI / 2, 0, 0]}>
+          <circleGeometry args={[0.07, 12]} />
+          <meshBasicMaterial color="#fff1d6" toneMapped={false} side={THREE.DoubleSide} />
+        </mesh>
+      ))}
+      {/* front wall */}
       <mesh position={[0, ceil / 2 - 0.5, -0.4]}>
         <boxGeometry args={[half * 2, ceil + 1, 0.2]} />
-        <meshStandardMaterial color="#09080f" />
+        <meshStandardMaterial color="#0d0807" />
       </mesh>
     </group>
   );
@@ -466,11 +555,11 @@ function FovGuides({ hall, focus }: { hall: Hall; focus: string | null }) {
   return (
     <group>
       <lineSegments geometry={geometry.g}>
-        <lineBasicMaterial color="#fde047" transparent opacity={0.35} />
+        <lineBasicMaterial color="#6ee7b7" transparent opacity={0.3} />
       </lineSegments>
       <mesh position={[geometry.eye.x, geometry.eye.y - EYE_HEIGHT + 1.6, geometry.eye.z]} rotation={[Math.PI / 2, 0, 0]}>
         <torusGeometry args={[0.28, 0.03, 8, 32]} />
-        <meshBasicMaterial color="#fde047" toneMapped={false} />
+        <meshBasicMaterial color="#6ee7b7" toneMapped={false} />
       </mesh>
     </group>
   );
@@ -479,6 +568,7 @@ function FovGuides({ hall, focus }: { hall: Hall; focus: string | null }) {
 /** Lerps the camera between the overview and a seat's eye point; drag to look around, wheel to zoom. */
 function CameraRig({ hall, focus }: { hall: Hall; focus: string | null }) {
   const gl = useThree((s) => s.gl);
+  const portrait = useThree((s) => s.size.width < s.size.height);
   const target = useMemo(() => {
     const d = hall.dimensions;
     const cy = screenCentreY(hall);
@@ -499,7 +589,11 @@ function CameraRig({ hall, focus }: { hall: Hall; focus: string | null }) {
   const pos = useRef(target.pos.clone());
   const look = useRef(target.look.clone());
   const offset = useRef({ yaw: 0, pitch: 0, returning: false });
-  const fov = useRef(60);
+  // Portrait phones need a wider vertical angle to fit the screen's width.
+  const fov = useRef(portrait ? 88 : 60);
+  useEffect(() => {
+    fov.current = portrait ? 88 : 60;
+  }, [portrait]);
 
   useEffect(() => {
     offset.current.returning = true;
@@ -527,7 +621,7 @@ function CameraRig({ hall, focus }: { hall: Hall; focus: string | null }) {
     };
     const onWheel = (e: WheelEvent) => {
       e.preventDefault();
-      fov.current = THREE.MathUtils.clamp(fov.current + e.deltaY * 0.03, 30, 80);
+      fov.current = THREE.MathUtils.clamp(fov.current + e.deltaY * 0.03, 30, 100);
     };
     el.addEventListener("pointerdown", onDown);
     window.addEventListener("pointermove", onMove);
@@ -576,15 +670,17 @@ export default function Cinema3DViewer(props: Cinema3DViewerProps) {
         gl.toneMapping = THREE.ACESFilmicToneMapping;
       }}
     >
-      <color attach="background" args={["#05060a"]} />
-      <fog attach="fog" args={["#05060a", 18, 55]} />
-      <ambientLight intensity={0.6} color="#a5b4fc" />
-      <hemisphereLight args={["#475569", "#0b0d14", 0.9]} />
+      <color attach="background" args={["#080505"]} />
+      <fog attach="fog" args={["#0a0605", 20, 60]} />
+      <ambientLight intensity={0.45} color="#ffd6b0" />
+      <hemisphereLight args={["#6b4a3a", "#120a08", 0.8]} />
+      <directionalLight position={[0, 8, 6]} intensity={0.35} color="#ffe2c4" />
       <Room hall={hall} />
       <Screen hall={hall} />
       {props.trailerId && props.trailerOn && <TrailerOnScreen hall={hall} videoId={props.trailerId} muted={props.muted ?? true} />}
       <RowLabels hall={hall} />
       <Seats {...props} />
+      <Audience hall={hall} />
       <FovGuides hall={hall} focus={focus} />
       <CameraRig hall={hall} focus={focus} />
     </Canvas>

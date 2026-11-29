@@ -15,4 +15,6 @@ export function todayInNairobi(now = new Date()): string {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Nairobi" }).format(now);
 }
 
-export const formatKes = (n: number) => `KES ${n.toLocaleString("en-KE")}`;
+/** Locale-independent so server and browser render the same text. */
+export const groupThousands = (n: number) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+export const formatKes = (n: number) => `KES ${groupThousands(n)}`;
