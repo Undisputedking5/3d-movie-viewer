@@ -24,7 +24,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               </span>
               <span className="max-w-3xl leading-relaxed sm:text-right">
                 An independent seat-preview tool, not affiliated with any cinema. Showtimes are copied from the cinemas&apos;
-                public listings; hall layouts are approximations and taken seats are simulated. Book on each cinema&apos;s own
+                public listings. Century Cinemax halls follow Century's own seat plans; other halls are approximations. Taken seats are simulated. Book on each cinema&apos;s own
                 website.
               </span>
             </div>

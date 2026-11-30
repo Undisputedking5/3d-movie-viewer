@@ -6,16 +6,21 @@ Seed halls:
 
 | City | Venue | Hall | Format |
 | --- | --- | --- | --- |
-| Nairobi | Century Cinemax, Garden City Mall | IMAX Hall (curved screen, VIP back rows) | IMAX |
+| Nairobi | Century Cinemax, Garden City Mall | IMAX Hall (approximate) | IMAX |
+| Nairobi | Century Cinemax, Garden City Mall | Large Hall, 288 seats (real plan) | 2D |
+| Nairobi | Century Cinemax, Garden City Mall | Medium Hall, 192 seats (real plan) | 2D |
+| Nairobi | Century Cinemax, Garden City Mall | Small Hall, 108 seats (real plan) | 2D |
+| Nairobi | Century Cinemax, The Junction Mall | Main Hall, 197 seats (real plan) | 2D |
+| Nairobi | Century Cinemax, Two Rivers Mall | Main Hall, 308 seats, numbered right to left (real plan) | 2D |
 | Nairobi | Anga Sky Cinema, Panari Sky Centre | Screen 1 (steep rake, couple sofas) | 3D |
-| Nairobi | Century Cinemax, Sarit Centre | Screen 1 | 2D |
+| Nairobi | Century Cinemax, Sarit Centre | Screen 1, 288 seats (real plan, same as Garden City Large Hall) | 2D |
 | Mombasa | Nyali Cinemax | Main Hall (VIP recliners) | 3D |
 
 Kisumu and Eldoret show up in the city filter with an empty state until their halls are mapped.
 
-> **What's real:** movies, trailers and showtimes come from the cinemas' public listings (snapshot of 29 Nov 2026). Anga Sky ticket prices are real, per showtime. Nyali and Century prices are estimates, because Nyali publishes its prices only as an image and Century shows them only inside its booking widget. Century publishes times only inside that widget too, so Century listings show "times on cinema site".
+> **What's real:** movies, trailers and showtimes come from the cinemas' public listings (snapshot of 30 Nov 2026, rebuilt by `scripts/build_snapshot.py`). Anga Sky ticket prices are real, per showtime. Nyali and Century prices are estimates, because Nyali publishes its prices only as an image and Century shows them only inside its booking flow. Century times come from each film's booking page, which shows one list of times next to a date picker; those times are applied to every date offered. Nyali lists today only.
 >
-> **What's simulated:** which seats are taken. The cinemas' live seat maps run on their ticketing systems: Nyali uses admit-one, whose robots.txt disallows automated access, and Century and Anga load seats in their booking widgets. Using real availability needs a data feed or API agreement with each cinema. Hall layouts are realistic approximations, not official seat plans.
+> **What's simulated:** which seats are taken. The cinemas' live seat maps run on their ticketing systems: Nyali uses admit-one, whose robots.txt disallows automated access, and Century and Anga load seats in their booking widgets. Using real availability needs a data feed or API agreement with each cinema. The six Century Cinemax halls marked "real plan" follow Century's own seat maps (rows, seat numbers and aisles, built by `scripts/century_layouts.mjs`); the other halls are realistic approximations. Room dimensions (screen size, row spacing) are estimates everywhere.
 
 ## Quick start
 

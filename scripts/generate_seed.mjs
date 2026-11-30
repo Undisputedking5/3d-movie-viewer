@@ -1,5 +1,6 @@
 // Generates data/halls/*.json. Run: node scripts/generate_seed.mjs
-// Layouts are realistic approximations for demo purposes, not official seat plans.
+// Approximate layouts for halls we have no official seat plan for yet.
+// Century Cinemax halls with real plans are built by scripts/century_layouts.mjs instead.
 import { writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -119,32 +120,6 @@ const halls = [
     rows: [
       ...Array.from({ length: 8 }, () => ({ tier: "Standard", priceKes: 800, blocks: [4, 10, 4] })),
       ...Array.from({ length: 2 }, () => ({ tier: "Couple", priceKes: 1700, blocks: [2, 5, 2], span: 2 })),
-    ],
-  }),
-  hall({
-    id: "sarit-screen-1",
-    venueId: "century-cinemax-sarit",
-    city: "nairobi",
-    name: "Century Cinemax — Sarit Centre",
-    hallName: "Screen 1",
-    format: "2D",
-    bookingUrl: "https://centurycinemax.co.ke/",
-    address: "Sarit Centre, Westlands, Nairobi",
-    seed: 3303,
-    baseDensity: 0.15,
-    dimensions: {
-      screenWidthMeters: 13,
-      screenHeightMeters: 5.5,
-      screenCurvature: 0,
-      screenBottomHeightMeters: 1.2,
-      distanceFirstRowMeters: 4.6,
-      rowSpacingMeters: 1.0,
-      seatWidthMeters: 0.55,
-      rowRiseMeters: 0.3,
-    },
-    rows: [
-      ...Array.from({ length: 11 }, (_, i) => ({ tier: "Standard", priceKes: 700, blocks: i < 2 ? [12] : [3, 12, 3] })),
-      { tier: "VIP", priceKes: 1000, blocks: [2, 10, 2], seatWidth: 0.7 },
     ],
   }),
   hall({

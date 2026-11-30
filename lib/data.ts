@@ -5,10 +5,15 @@ import gardenCity from "@/data/halls/garden-city-imax.json";
 import panari from "@/data/halls/panari-screen-1.json";
 import sarit from "@/data/halls/sarit-screen-1.json";
 import nyali from "@/data/halls/nyali-main-hall.json";
+import gardenCity1 from "@/data/halls/garden-city-hall-1.json";
+import gardenCity2 from "@/data/halls/garden-city-hall-2.json";
+import gardenCity3 from "@/data/halls/garden-city-hall-3.json";
+import junction from "@/data/halls/junction-main-hall.json";
+import twoRivers from "@/data/halls/two-rivers-main-hall.json";
 import moviesJson from "@/data/movies.json";
 import snapshotJson from "@/data/showtimes.json";
 
-export const HALLS = [gardenCity, panari, sarit, nyali] as unknown as Hall[];
+export const HALLS = [gardenCity, gardenCity1, gardenCity2, gardenCity3, junction, twoRivers, sarit, panari, nyali] as unknown as Hall[];
 export const MOVIES = moviesJson as Movie[];
 
 export const getHall = (id: string) => HALLS.find((h) => h.id === id);

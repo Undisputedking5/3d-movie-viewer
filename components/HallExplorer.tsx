@@ -215,6 +215,7 @@ export default function HallExplorer({ hall, date, show, otherShows, listing, mo
             </h1>
             <p className="mt-1.5 text-zinc-400">
               {movie ? <span className="font-semibold text-zinc-200">{movie.title}</span> : "No listing"} · {listing?.format ?? hall.format} ·{" "}
+              {listing?.screen ? `${listing.screen} · ` : ""}
               {shortDate(date)}
               {show ? ` · ${show.time}` : listing ? " · times on the cinema's site" : ""}
               {publishedPrice ? ` · ${formatKes(publishedPrice)} per ticket` : ""}
@@ -468,7 +469,10 @@ export default function HallExplorer({ hall, date, show, otherShows, listing, mo
             ) : null}
             . Showtimes{publishedPrice ? " and prices" : ""} come from the cinema&apos;s website. Sold seats here are simulated
             because the cinemas don&apos;t publish live seat maps, so check availability when you book.
-            {priceEstimated ? " Prices marked ≈ are estimates." : ""}
+            {priceEstimated ? " Prices marked ≈ are estimates: this cinema shows prices only inside its booking flow." : ""}
+            {/centurycinemax/.test(bookingUrl)
+              ? " Century lists one set of times next to its date picker, so we show those times for each date it offers."
+              : ""}
           </span>
         </p>
         <div className="flex gap-2">

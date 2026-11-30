@@ -1,80 +1,335 @@
 {
  "source": "snapshot",
- "capturedAt": "2026-11-29",
- "notes": "Copied from the cinemas' public listings on 29 Nov 2026: Anga Sky (cinema.angacinemas.com/sky, times + prices), Nyali Cinemax (nyalicinemax.com, today's times), Century Cinemax (centurycinemax.co.ke, movies + dates; times load in their booking widget so they are not included). Refresh with scripts/scrape_showtimes.py or by editing this file.",
+ "capturedAt": "2026-11-30",
+ "notes": "Copied from the cinemas' public pages on 30 Nov 2026. Anga Sky: times and prices per showtime. Century Cinemax: times from each film's booking page (prices appear only inside their booking flow, so the app estimates them). Rebuild with scripts/build_snapshot.py.",
  "showtimes": [
   {
-   "id": "panari-screen-1_2026-11-29_1100_hexed",
-   "hallId": "panari-screen-1",
-   "movieId": "hexed",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "format": "3D",
-   "priceKes": 850,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
+   "id": "nyali-main-hall_2026-11-30_0945_the-cat-in-the-hat_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-11-30",
+   "time": "09:45",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
   },
   {
-   "id": "panari-screen-1_2026-11-29_1300_hexed",
-   "hallId": "panari-screen-1",
-   "movieId": "hexed",
-   "date": "2026-11-29",
-   "time": "13:00",
-   "format": "3D",
-   "priceKes": 850,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
+   "id": "nyali-main-hall_2026-11-30_1000_the-cat-in-the-hat_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-11-30",
+   "time": "10:00",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
   },
   {
-   "id": "panari-screen-1_2026-11-29_1500_hexed",
-   "hallId": "panari-screen-1",
+   "id": "nyali-main-hall_2026-11-30_1000_hexed_3d",
+   "hallId": "nyali-main-hall",
    "movieId": "hexed",
-   "date": "2026-11-29",
-   "time": "15:00",
+   "date": "2026-11-30",
+   "time": "10:00",
    "format": "3D",
-   "priceKes": 850,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
+   "bookingUrl": "https://nyalicinemax.com/whatson"
   },
   {
-   "id": "panari-screen-1_2026-11-29_1700_hexed",
-   "hallId": "panari-screen-1",
-   "movieId": "hexed",
-   "date": "2026-11-29",
-   "time": "17:00",
-   "format": "3D",
-   "priceKes": 850,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
+   "id": "nyali-main-hall_2026-11-30_1030_the-cat-in-the-hat_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-11-30",
+   "time": "10:30",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
   },
   {
-   "id": "panari-screen-1_2026-11-30_1200_hexed",
-   "hallId": "panari-screen-1",
+   "id": "nyali-main-hall_2026-11-30_1030_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "10:30",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1030_hexed_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hexed",
+   "date": "2026-11-30",
+   "time": "10:30",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1045_the-cat-in-the-hat_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-11-30",
+   "time": "10:45",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1200_focker-in-law_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "focker-in-law",
+   "date": "2026-11-30",
+   "time": "12:00",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1200_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "12:00",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1200_hexed_2d",
+   "hallId": "nyali-main-hall",
    "movieId": "hexed",
    "date": "2026-11-30",
    "time": "12:00",
-   "format": "3D",
-   "priceKes": 500,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
   },
   {
-   "id": "panari-screen-1_2026-11-30_1400_hexed",
-   "hallId": "panari-screen-1",
+   "id": "nyali-main-hall_2026-11-30_1215_hexed_3d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hexed",
+   "date": "2026-11-30",
+   "time": "12:15",
+   "format": "3D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1400_focker-in-law_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "focker-in-law",
+   "date": "2026-11-30",
+   "time": "14:00",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1400_the-cat-in-the-hat_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-11-30",
+   "time": "14:00",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1400_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "14:00",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1400_hexed_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hexed",
+   "date": "2026-11-30",
+   "time": "14:00",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1400_hexed_3d",
+   "hallId": "nyali-main-hall",
    "movieId": "hexed",
    "date": "2026-11-30",
    "time": "14:00",
    "format": "3D",
-   "priceKes": 500,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
+   "bookingUrl": "https://nyalicinemax.com/whatson"
   },
   {
-   "id": "panari-screen-1_2026-11-30_1600_hexed",
-   "hallId": "panari-screen-1",
+   "id": "nyali-main-hall_2026-11-30_1400_ramayana-rise-of-a-legend_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "ramayana-rise-of-a-legend",
+   "date": "2026-11-30",
+   "time": "14:00",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1400_ramayana-rise-of-a-legend_3d",
+   "hallId": "nyali-main-hall",
+   "movieId": "ramayana-rise-of-a-legend",
+   "date": "2026-11-30",
+   "time": "14:00",
+   "format": "3D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1415_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "14:15",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1430_the-cat-in-the-hat_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-11-30",
+   "time": "14:30",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1430_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "14:30",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1430_hexed_2d",
+   "hallId": "nyali-main-hall",
    "movieId": "hexed",
    "date": "2026-11-30",
-   "time": "16:00",
-   "format": "3D",
-   "priceKes": 500,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
+   "time": "14:30",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
   },
   {
-   "id": "panari-screen-1_2026-11-30_1800_hexed",
+   "id": "nyali-main-hall_2026-11-30_1430_hexed_3d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hexed",
+   "date": "2026-11-30",
+   "time": "14:30",
+   "format": "3D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1600_ghost-soldier_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "ghost-soldier",
+   "date": "2026-11-30",
+   "time": "16:00",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1615_the-cat-in-the-hat_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-11-30",
+   "time": "16:15",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1615_hexed_3d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hexed",
+   "date": "2026-11-30",
+   "time": "16:15",
+   "format": "3D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1630_focker-in-law_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "focker-in-law",
+   "date": "2026-11-30",
+   "time": "16:30",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1630_the-cat-in-the-hat_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-11-30",
+   "time": "16:30",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1630_hexed_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hexed",
+   "date": "2026-11-30",
+   "time": "16:30",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1645_the-cat-in-the-hat_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-11-30",
+   "time": "16:45",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1645_hexed_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hexed",
+   "date": "2026-11-30",
+   "time": "16:45",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1700_ramayana-rise-of-a-legend_3d",
+   "hallId": "nyali-main-hall",
+   "movieId": "ramayana-rise-of-a-legend",
+   "date": "2026-11-30",
+   "time": "17:00",
+   "format": "3D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1715_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "17:15",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "garden-city-hall-1_2026-11-30_1730_focker-in-law_2d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "focker-in-law",
+   "date": "2026-11-30",
+   "time": "17:30",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/focker_in_law",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1800_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "18:00",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1800_hexed_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hexed",
+   "date": "2026-11-30",
+   "time": "18:00",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "panari-screen-1_2026-11-30_1800_hexed_3d",
    "hallId": "panari-screen-1",
    "movieId": "hexed",
    "date": "2026-11-30",
@@ -84,137 +339,170 @@
    "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "panari-screen-1_2026-12-01_1300_hexed",
-   "hallId": "panari-screen-1",
-   "movieId": "hexed",
-   "date": "2026-12-01",
-   "time": "13:00",
-   "format": "3D",
-   "priceKes": 600,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-01_1500_hexed",
-   "hallId": "panari-screen-1",
-   "movieId": "hexed",
-   "date": "2026-12-01",
-   "time": "15:00",
-   "format": "3D",
-   "priceKes": 600,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-01_1720_hexed",
-   "hallId": "panari-screen-1",
-   "movieId": "hexed",
-   "date": "2026-12-01",
-   "time": "17:20",
-   "format": "3D",
-   "priceKes": 600,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-02_1300_hexed",
-   "hallId": "panari-screen-1",
-   "movieId": "hexed",
-   "date": "2026-12-02",
-   "time": "13:00",
-   "format": "3D",
-   "priceKes": 600,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-02_1520_hexed",
-   "hallId": "panari-screen-1",
-   "movieId": "hexed",
-   "date": "2026-12-02",
-   "time": "15:20",
-   "format": "3D",
-   "priceKes": 600,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-02_1720_hexed",
-   "hallId": "panari-screen-1",
-   "movieId": "hexed",
-   "date": "2026-12-02",
-   "time": "17:20",
-   "format": "3D",
-   "priceKes": 600,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-02_1920_hexed",
-   "hallId": "panari-screen-1",
-   "movieId": "hexed",
-   "date": "2026-12-02",
-   "time": "19:20",
-   "format": "3D",
-   "priceKes": 600,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-03_1300_hexed",
-   "hallId": "panari-screen-1",
-   "movieId": "hexed",
-   "date": "2026-12-03",
-   "time": "13:00",
-   "format": "3D",
-   "priceKes": 600,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-03_1500_hexed",
-   "hallId": "panari-screen-1",
-   "movieId": "hexed",
-   "date": "2026-12-03",
-   "time": "15:00",
-   "format": "3D",
-   "priceKes": 600,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-03_1720_hexed",
-   "hallId": "panari-screen-1",
-   "movieId": "hexed",
-   "date": "2026-12-03",
-   "time": "17:20",
-   "format": "3D",
-   "priceKes": 600,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-11-29_1100_focker-in-law",
-   "hallId": "panari-screen-1",
-   "movieId": "focker-in-law",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "format": "2D",
-   "priceKes": 800,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-11-29_2020_focker-in-law",
-   "hallId": "panari-screen-1",
-   "movieId": "focker-in-law",
-   "date": "2026-11-29",
-   "time": "20:20",
-   "format": "2D",
-   "priceKes": 800,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-11-30_1630_focker-in-law",
-   "hallId": "panari-screen-1",
-   "movieId": "focker-in-law",
+   "id": "nyali-main-hall_2026-11-30_1830_ghost-soldier_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "ghost-soldier",
    "date": "2026-11-30",
-   "time": "16:30",
+   "time": "18:30",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1830_hexed_3d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hexed",
+   "date": "2026-11-30",
+   "time": "18:30",
+   "format": "3D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "panari-screen-1_2026-11-30_1830_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "18:30",
    "format": "2D",
    "priceKes": 450,
    "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "panari-screen-1_2026-11-30_2000_focker-in-law",
+   "id": "nyali-main-hall_2026-11-30_1845_focker-in-law_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "focker-in-law",
+   "date": "2026-11-30",
+   "time": "18:45",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1845_hexed_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hexed",
+   "date": "2026-11-30",
+   "time": "18:45",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1845_ramayana-rise-of-a-legend_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "ramayana-rise-of-a-legend",
+   "date": "2026-11-30",
+   "time": "18:45",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "garden-city-imax_2026-11-30_1900_hunger-games-sunrise-on-the-reaping_imax_5",
+   "hallId": "garden-city-imax",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "format": "IMAX",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_hunger_games_sunrise_on_the_reaping_2d_imax",
+   "screen": "IMAX Cinema 5"
+  },
+  {
+   "id": "junction-main-hall_2026-11-30_1900_hunger-games-sunrise-on-the-reaping_2d_2",
+   "hallId": "junction-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 2"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1900_focker-in-law_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "focker-in-law",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_1900_ghost-soldier_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "ghost-soldier",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "sarit-screen-1_2026-11-30_1900_hunger-games-sunrise-on-the-reaping_2d_1",
+   "hallId": "sarit-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 1"
+  },
+  {
+   "id": "sarit-screen-1_2026-11-30_1900_hexed_3d_2",
+   "hallId": "sarit-screen-1",
+   "movieId": "hexed",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/hexed_3d",
+   "screen": "Screen 2"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-11-30_1900_hunger-games-sunrise-on-the-reaping_2d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "garden-city-hall-2_2026-11-30_1915_hexed_3d_3",
+   "hallId": "garden-city-hall-2",
+   "movieId": "hexed",
+   "date": "2026-11-30",
+   "time": "19:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/hexed_3d",
+   "screen": "Cinema 3"
+  },
+  {
+   "id": "junction-main-hall_2026-11-30_1915_hexed_3d_1",
+   "hallId": "junction-main-hall",
+   "movieId": "hexed",
+   "date": "2026-11-30",
+   "time": "19:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/hexed_3d",
+   "screen": "Screen 1"
+  },
+  {
+   "id": "garden-city-hall-1_2026-11-30_1945_focker-in-law_2d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "focker-in-law",
+   "date": "2026-11-30",
+   "time": "19:45",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/focker_in_law",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "garden-city-hall-2_2026-11-30_1945_ghost-soldier_2d_4",
+   "hallId": "garden-city-hall-2",
+   "movieId": "ghost-soldier",
+   "date": "2026-11-30",
+   "time": "19:45",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/ghost_soldier",
+   "screen": "Cinema 4"
+  },
+  {
+   "id": "panari-screen-1_2026-11-30_2000_focker-in-law_2d",
    "hallId": "panari-screen-1",
    "movieId": "focker-in-law",
    "date": "2026-11-30",
@@ -224,7 +512,181 @@
    "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "panari-screen-1_2026-12-01_1200_focker-in-law",
+   "id": "nyali-main-hall_2026-11-30_2030_focker-in-law_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "focker-in-law",
+   "date": "2026-11-30",
+   "time": "20:30",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_2100_focker-in-law_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "focker-in-law",
+   "date": "2026-11-30",
+   "time": "21:00",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_2100_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "21:00",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_2115_focker-in-law_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "focker-in-law",
+   "date": "2026-11-30",
+   "time": "21:15",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_2115_ghost-soldier_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "ghost-soldier",
+   "date": "2026-11-30",
+   "time": "21:15",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "nyali-main-hall_2026-11-30_2115_hexed_2d",
+   "hallId": "nyali-main-hall",
+   "movieId": "hexed",
+   "date": "2026-11-30",
+   "time": "21:15",
+   "format": "2D",
+   "bookingUrl": "https://nyalicinemax.com/whatson"
+  },
+  {
+   "id": "sarit-screen-1_2026-11-30_2115_ramayana-rise-of-a-legend_2d_2",
+   "hallId": "sarit-screen-1",
+   "movieId": "ramayana-rise-of-a-legend",
+   "date": "2026-11-30",
+   "time": "21:15",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/ramayana_rise_of_a_legend_hindi",
+   "screen": "Screen 2"
+  },
+  {
+   "id": "panari-screen-1_2026-11-30_2120_ghost-soldier_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "ghost-soldier",
+   "date": "2026-11-30",
+   "time": "21:20",
+   "format": "2D",
+   "priceKes": 450,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "garden-city-hall-1_2026-11-30_2200_focker-in-law_2d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "focker-in-law",
+   "date": "2026-11-30",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/focker_in_law",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "garden-city-hall-2_2026-11-30_2200_ghost-soldier_2d_3",
+   "hallId": "garden-city-hall-2",
+   "movieId": "ghost-soldier",
+   "date": "2026-11-30",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/ghost_soldier",
+   "screen": "Cinema 3"
+  },
+  {
+   "id": "garden-city-hall-3_2026-11-30_2200_spider-man-brand-new-day_2d_atmos",
+   "hallId": "garden-city-hall-3",
+   "movieId": "spider-man-brand-new-day",
+   "date": "2026-11-30",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/spider_man_brand_new_day",
+   "screen": "Cinema 2 VIP ATMOS"
+  },
+  {
+   "id": "garden-city-imax_2026-11-30_2200_hunger-games-sunrise-on-the-reaping_imax_5",
+   "hallId": "garden-city-imax",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "22:00",
+   "format": "IMAX",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_hunger_games_sunrise_on_the_reaping_2d_imax",
+   "screen": "IMAX Cinema 5"
+  },
+  {
+   "id": "junction-main-hall_2026-11-30_2200_hunger-games-sunrise-on-the-reaping_2d_2",
+   "hallId": "junction-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 2"
+  },
+  {
+   "id": "panari-screen-1_2026-11-30_2200_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "22:00",
+   "format": "2D",
+   "priceKes": 450,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "sarit-screen-1_2026-11-30_2200_hunger-games-sunrise-on-the-reaping_2d_1",
+   "hallId": "sarit-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 1"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-11-30_2200_hunger-games-sunrise-on-the-reaping_2d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-11-30",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "junction-main-hall_2026-12-01_1100_the-cat-in-the-hat_3d_3",
+   "hallId": "junction-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-01",
+   "time": "11:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_cat_in_the_hat_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-01_1130_the-cat-in-the-hat_2d_4",
+   "hallId": "garden-city-hall-2",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-01",
+   "time": "11:30",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_cat_in_the_hat",
+   "screen": "Cinema 4"
+  },
+  {
+   "id": "panari-screen-1_2026-12-01_1200_focker-in-law_2d",
    "hallId": "panari-screen-1",
    "movieId": "focker-in-law",
    "date": "2026-12-01",
@@ -234,7 +696,257 @@
    "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "panari-screen-1_2026-12-01_2120_focker-in-law",
+   "id": "junction-main-hall_2026-12-01_1300_the-cat-in-the-hat_3d_3",
+   "hallId": "junction-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-01",
+   "time": "13:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_cat_in_the_hat_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "panari-screen-1_2026-12-01_1300_hexed_3d",
+   "hallId": "panari-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-01",
+   "time": "13:00",
+   "format": "3D",
+   "priceKes": 600,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-01_1330_the-cat-in-the-hat_2d_4",
+   "hallId": "garden-city-hall-2",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-01",
+   "time": "13:30",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_cat_in_the_hat",
+   "screen": "Cinema 4"
+  },
+  {
+   "id": "panari-screen-1_2026-12-01_1400_ghost-soldier_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "ghost-soldier",
+   "date": "2026-12-01",
+   "time": "14:00",
+   "format": "2D",
+   "priceKes": 550,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "junction-main-hall_2026-12-01_1500_the-cat-in-the-hat_3d_3",
+   "hallId": "junction-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-01",
+   "time": "15:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_cat_in_the_hat_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "panari-screen-1_2026-12-01_1500_hexed_3d",
+   "hallId": "panari-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-01",
+   "time": "15:00",
+   "format": "3D",
+   "priceKes": 600,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-01_1530_the-cat-in-the-hat_2d_4",
+   "hallId": "garden-city-hall-2",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-01",
+   "time": "15:30",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_cat_in_the_hat",
+   "screen": "Cinema 4"
+  },
+  {
+   "id": "panari-screen-1_2026-12-01_1540_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-01",
+   "time": "15:40",
+   "format": "2D",
+   "priceKes": 550,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "junction-main-hall_2026-12-01_1700_spider-man-brand-new-day_3d_3",
+   "hallId": "junction-main-hall",
+   "movieId": "spider-man-brand-new-day",
+   "date": "2026-12-01",
+   "time": "17:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/spider_man_brand_new_day_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "panari-screen-1_2026-12-01_1720_hexed_3d",
+   "hallId": "panari-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-01",
+   "time": "17:20",
+   "format": "3D",
+   "priceKes": 600,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-01_1725_the-cat-in-the-hat_2d_4",
+   "hallId": "garden-city-hall-2",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-01",
+   "time": "17:25",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_cat_in_the_hat",
+   "screen": "Cinema 4"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-01_1730_focker-in-law_2d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "focker-in-law",
+   "date": "2026-12-01",
+   "time": "17:30",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/focker_in_law",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "panari-screen-1_2026-12-01_1830_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-01",
+   "time": "18:30",
+   "format": "2D",
+   "priceKes": 550,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "garden-city-imax_2026-12-01_1900_hunger-games-sunrise-on-the-reaping_imax_5",
+   "hallId": "garden-city-imax",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "format": "IMAX",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_hunger_games_sunrise_on_the_reaping_2d_imax",
+   "screen": "IMAX Cinema 5"
+  },
+  {
+   "id": "junction-main-hall_2026-12-01_1900_hunger-games-sunrise-on-the-reaping_2d_2",
+   "hallId": "junction-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 2"
+  },
+  {
+   "id": "sarit-screen-1_2026-12-01_1900_hunger-games-sunrise-on-the-reaping_2d_1",
+   "hallId": "sarit-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 1"
+  },
+  {
+   "id": "sarit-screen-1_2026-12-01_1900_hexed_3d_2",
+   "hallId": "sarit-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/hexed_3d",
+   "screen": "Screen 2"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-01_1900_hunger-games-sunrise-on-the-reaping_2d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-01_1915_hexed_3d_3",
+   "hallId": "garden-city-hall-2",
+   "movieId": "hexed",
+   "date": "2026-12-01",
+   "time": "19:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/hexed_3d",
+   "screen": "Cinema 3"
+  },
+  {
+   "id": "junction-main-hall_2026-12-01_1915_hexed_3d_1",
+   "hallId": "junction-main-hall",
+   "movieId": "hexed",
+   "date": "2026-12-01",
+   "time": "19:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/hexed_3d",
+   "screen": "Screen 1"
+  },
+  {
+   "id": "panari-screen-1_2026-12-01_1920_ghost-soldier_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "ghost-soldier",
+   "date": "2026-12-01",
+   "time": "19:20",
+   "format": "2D",
+   "priceKes": 600,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-01_1945_focker-in-law_2d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "focker-in-law",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/focker_in_law",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-01_1945_ghost-soldier_2d_4",
+   "hallId": "garden-city-hall-2",
+   "movieId": "ghost-soldier",
+   "date": "2026-12-01",
+   "time": "19:45",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/ghost_soldier",
+   "screen": "Cinema 4"
+  },
+  {
+   "id": "panari-screen-1_2026-12-01_2100_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-01",
+   "time": "21:00",
+   "format": "2D",
+   "priceKes": 550,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "sarit-screen-1_2026-12-01_2115_ramayana-rise-of-a-legend_2d_2",
+   "hallId": "sarit-screen-1",
+   "movieId": "ramayana-rise-of-a-legend",
+   "date": "2026-12-01",
+   "time": "21:15",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/ramayana_rise_of_a_legend_hindi",
+   "screen": "Screen 2"
+  },
+  {
+   "id": "panari-screen-1_2026-12-01_2120_focker-in-law_2d",
    "hallId": "panari-screen-1",
    "movieId": "focker-in-law",
    "date": "2026-12-01",
@@ -244,7 +956,137 @@
    "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "panari-screen-1_2026-12-02_1445_focker-in-law",
+   "id": "garden-city-hall-1_2026-12-01_2200_focker-in-law_2d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "focker-in-law",
+   "date": "2026-12-01",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/focker_in_law",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-01_2200_ghost-soldier_2d_3",
+   "hallId": "garden-city-hall-2",
+   "movieId": "ghost-soldier",
+   "date": "2026-12-01",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/ghost_soldier",
+   "screen": "Cinema 3"
+  },
+  {
+   "id": "garden-city-hall-3_2026-12-01_2200_spider-man-brand-new-day_2d_atmos",
+   "hallId": "garden-city-hall-3",
+   "movieId": "spider-man-brand-new-day",
+   "date": "2026-12-01",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/spider_man_brand_new_day",
+   "screen": "Cinema 2 VIP ATMOS"
+  },
+  {
+   "id": "garden-city-imax_2026-12-01_2200_hunger-games-sunrise-on-the-reaping_imax_5",
+   "hallId": "garden-city-imax",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-01",
+   "time": "22:00",
+   "format": "IMAX",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_hunger_games_sunrise_on_the_reaping_2d_imax",
+   "screen": "IMAX Cinema 5"
+  },
+  {
+   "id": "junction-main-hall_2026-12-01_2200_hunger-games-sunrise-on-the-reaping_2d_2",
+   "hallId": "junction-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-01",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 2"
+  },
+  {
+   "id": "sarit-screen-1_2026-12-01_2200_hunger-games-sunrise-on-the-reaping_2d_1",
+   "hallId": "sarit-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-01",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 1"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-01_2200_hunger-games-sunrise-on-the-reaping_2d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-01",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "junction-main-hall_2026-12-02_1100_the-cat-in-the-hat_3d_3",
+   "hallId": "junction-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-02",
+   "time": "11:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_cat_in_the_hat_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-02_1130_the-cat-in-the-hat_2d_4",
+   "hallId": "garden-city-hall-2",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-02",
+   "time": "11:30",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_cat_in_the_hat",
+   "screen": "Cinema 4"
+  },
+  {
+   "id": "panari-screen-1_2026-12-02_1200_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-02",
+   "time": "12:00",
+   "format": "2D",
+   "priceKes": 550,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "junction-main-hall_2026-12-02_1300_the-cat-in-the-hat_3d_3",
+   "hallId": "junction-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-02",
+   "time": "13:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_cat_in_the_hat_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "panari-screen-1_2026-12-02_1300_hexed_3d",
+   "hallId": "panari-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-02",
+   "time": "13:00",
+   "format": "3D",
+   "priceKes": 600,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-02_1330_the-cat-in-the-hat_2d_4",
+   "hallId": "garden-city-hall-2",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-02",
+   "time": "13:30",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_cat_in_the_hat",
+   "screen": "Cinema 4"
+  },
+  {
+   "id": "panari-screen-1_2026-12-02_1445_focker-in-law_2d",
    "hallId": "panari-screen-1",
    "movieId": "focker-in-law",
    "date": "2026-12-02",
@@ -254,87 +1096,37 @@
    "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "panari-screen-1_2026-12-03_1200_focker-in-law",
-   "hallId": "panari-screen-1",
-   "movieId": "focker-in-law",
-   "date": "2026-12-03",
-   "time": "12:00",
-   "format": "2D",
-   "priceKes": 550,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
+   "id": "junction-main-hall_2026-12-02_1500_the-cat-in-the-hat_3d_3",
+   "hallId": "junction-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-02",
+   "time": "15:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_cat_in_the_hat_3d",
+   "screen": "Screen 3"
   },
   {
-   "id": "panari-screen-1_2026-12-03_2120_focker-in-law",
+   "id": "panari-screen-1_2026-12-02_1520_hexed_3d",
    "hallId": "panari-screen-1",
-   "movieId": "focker-in-law",
-   "date": "2026-12-03",
-   "time": "21:20",
-   "format": "2D",
-   "priceKes": 550,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-11-29_1300_ghost-soldier",
-   "hallId": "panari-screen-1",
-   "movieId": "ghost-soldier",
-   "date": "2026-11-29",
-   "time": "13:00",
-   "format": "2D",
-   "priceKes": 700,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-11-29_2210_ghost-soldier",
-   "hallId": "panari-screen-1",
-   "movieId": "ghost-soldier",
-   "date": "2026-11-29",
-   "time": "22:10",
-   "format": "2D",
-   "priceKes": 700,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-11-30_1200_ghost-soldier",
-   "hallId": "panari-screen-1",
-   "movieId": "ghost-soldier",
-   "date": "2026-11-30",
-   "time": "12:00",
-   "format": "2D",
-   "priceKes": 450,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-11-30_2120_ghost-soldier",
-   "hallId": "panari-screen-1",
-   "movieId": "ghost-soldier",
-   "date": "2026-11-30",
-   "time": "21:20",
-   "format": "2D",
-   "priceKes": 450,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-01_1400_ghost-soldier",
-   "hallId": "panari-screen-1",
-   "movieId": "ghost-soldier",
-   "date": "2026-12-01",
-   "time": "14:00",
-   "format": "2D",
-   "priceKes": 550,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-01_1920_ghost-soldier",
-   "hallId": "panari-screen-1",
-   "movieId": "ghost-soldier",
-   "date": "2026-12-01",
-   "time": "19:20",
-   "format": "2D",
+   "movieId": "hexed",
+   "date": "2026-12-02",
+   "time": "15:20",
+   "format": "3D",
    "priceKes": 600,
    "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "panari-screen-1_2026-12-02_1640_ghost-soldier",
+   "id": "garden-city-hall-2_2026-12-02_1530_the-cat-in-the-hat_2d_4",
+   "hallId": "garden-city-hall-2",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-02",
+   "time": "15:30",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_cat_in_the_hat",
+   "screen": "Cinema 4"
+  },
+  {
+   "id": "panari-screen-1_2026-12-02_1640_ghost-soldier_2d",
    "hallId": "panari-screen-1",
    "movieId": "ghost-soldier",
    "date": "2026-12-02",
@@ -344,147 +1136,47 @@
    "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "panari-screen-1_2026-12-02_2110_ghost-soldier",
-   "hallId": "panari-screen-1",
-   "movieId": "ghost-soldier",
+   "id": "junction-main-hall_2026-12-02_1700_spider-man-brand-new-day_3d_3",
+   "hallId": "junction-main-hall",
+   "movieId": "spider-man-brand-new-day",
    "date": "2026-12-02",
-   "time": "21:10",
-   "format": "2D",
-   "priceKes": 550,
+   "time": "17:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/spider_man_brand_new_day_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "panari-screen-1_2026-12-02_1720_hexed_3d",
+   "hallId": "panari-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-02",
+   "time": "17:20",
+   "format": "3D",
+   "priceKes": 600,
    "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "panari-screen-1_2026-12-03_1400_ghost-soldier",
-   "hallId": "panari-screen-1",
-   "movieId": "ghost-soldier",
-   "date": "2026-12-03",
-   "time": "14:00",
+   "id": "garden-city-hall-2_2026-12-02_1725_the-cat-in-the-hat_2d_4",
+   "hallId": "garden-city-hall-2",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-02",
+   "time": "17:25",
    "format": "2D",
-   "priceKes": 550,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_cat_in_the_hat",
+   "screen": "Cinema 4"
   },
   {
-   "id": "panari-screen-1_2026-12-03_1920_ghost-soldier",
-   "hallId": "panari-screen-1",
-   "movieId": "ghost-soldier",
-   "date": "2026-12-03",
-   "time": "19:20",
-   "format": "2D",
-   "priceKes": 550,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-11-29_1440_hunger-games-sunrise-on-the-reaping",
-   "hallId": "panari-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-11-29",
-   "time": "14:40",
-   "format": "2D",
-   "priceKes": 700,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-11-29_1730_hunger-games-sunrise-on-the-reaping",
-   "hallId": "panari-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-11-29",
+   "id": "garden-city-hall-1_2026-12-02_1730_focker-in-law_2d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "focker-in-law",
+   "date": "2026-12-02",
    "time": "17:30",
    "format": "2D",
-   "priceKes": 700,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/focker_in_law",
+   "screen": "Cinema 1 ATMOS"
   },
   {
-   "id": "panari-screen-1_2026-11-29_1900_hunger-games-sunrise-on-the-reaping",
-   "hallId": "panari-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-11-29",
-   "time": "19:00",
-   "format": "2D",
-   "priceKes": 700,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-11-29_2200_hunger-games-sunrise-on-the-reaping",
-   "hallId": "panari-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-11-29",
-   "time": "22:00",
-   "format": "2D",
-   "priceKes": 700,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-11-30_1340_hunger-games-sunrise-on-the-reaping",
-   "hallId": "panari-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-11-30",
-   "time": "13:40",
-   "format": "2D",
-   "priceKes": 450,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-11-30_1830_hunger-games-sunrise-on-the-reaping",
-   "hallId": "panari-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-11-30",
-   "time": "18:30",
-   "format": "2D",
-   "priceKes": 450,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-11-30_2200_hunger-games-sunrise-on-the-reaping",
-   "hallId": "panari-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-11-30",
-   "time": "22:00",
-   "format": "2D",
-   "priceKes": 450,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-01_1540_hunger-games-sunrise-on-the-reaping",
-   "hallId": "panari-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-12-01",
-   "time": "15:40",
-   "format": "2D",
-   "priceKes": 550,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-01_1830_hunger-games-sunrise-on-the-reaping",
-   "hallId": "panari-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-12-01",
-   "time": "18:30",
-   "format": "2D",
-   "priceKes": 550,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-01_2100_hunger-games-sunrise-on-the-reaping",
-   "hallId": "panari-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-12-01",
-   "time": "21:00",
-   "format": "2D",
-   "priceKes": 550,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-02_1200_hunger-games-sunrise-on-the-reaping",
-   "hallId": "panari-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-12-02",
-   "time": "12:00",
-   "format": "2D",
-   "priceKes": 550,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-02_1820_hunger-games-sunrise-on-the-reaping",
+   "id": "panari-screen-1_2026-12-02_1820_hunger-games-sunrise-on-the-reaping_2d",
    "hallId": "panari-screen-1",
    "movieId": "hunger-games-sunrise-on-the-reaping",
    "date": "2026-12-02",
@@ -494,7 +1186,127 @@
    "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "panari-screen-1_2026-12-02_2120_hunger-games-sunrise-on-the-reaping",
+   "id": "garden-city-imax_2026-12-02_1900_hunger-games-sunrise-on-the-reaping_imax_5",
+   "hallId": "garden-city-imax",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "format": "IMAX",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_hunger_games_sunrise_on_the_reaping_2d_imax",
+   "screen": "IMAX Cinema 5"
+  },
+  {
+   "id": "junction-main-hall_2026-12-02_1900_hunger-games-sunrise-on-the-reaping_2d_2",
+   "hallId": "junction-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 2"
+  },
+  {
+   "id": "sarit-screen-1_2026-12-02_1900_hunger-games-sunrise-on-the-reaping_2d_1",
+   "hallId": "sarit-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 1"
+  },
+  {
+   "id": "sarit-screen-1_2026-12-02_1900_hexed_3d_2",
+   "hallId": "sarit-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/hexed_3d",
+   "screen": "Screen 2"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-02_1900_hunger-games-sunrise-on-the-reaping_2d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-02_1915_hexed_3d_3",
+   "hallId": "garden-city-hall-2",
+   "movieId": "hexed",
+   "date": "2026-12-02",
+   "time": "19:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/hexed_3d",
+   "screen": "Cinema 3"
+  },
+  {
+   "id": "junction-main-hall_2026-12-02_1915_hexed_3d_1",
+   "hallId": "junction-main-hall",
+   "movieId": "hexed",
+   "date": "2026-12-02",
+   "time": "19:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/hexed_3d",
+   "screen": "Screen 1"
+  },
+  {
+   "id": "panari-screen-1_2026-12-02_1920_hexed_3d",
+   "hallId": "panari-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-02",
+   "time": "19:20",
+   "format": "3D",
+   "priceKes": 600,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-02_1945_focker-in-law_2d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "focker-in-law",
+   "date": "2026-12-02",
+   "time": "19:45",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/focker_in_law",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-02_1945_ghost-soldier_2d_4",
+   "hallId": "garden-city-hall-2",
+   "movieId": "ghost-soldier",
+   "date": "2026-12-02",
+   "time": "19:45",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/ghost_soldier",
+   "screen": "Cinema 4"
+  },
+  {
+   "id": "panari-screen-1_2026-12-02_2110_ghost-soldier_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "ghost-soldier",
+   "date": "2026-12-02",
+   "time": "21:10",
+   "format": "2D",
+   "priceKes": 550,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "sarit-screen-1_2026-12-02_2115_ramayana-rise-of-a-legend_2d_2",
+   "hallId": "sarit-screen-1",
+   "movieId": "ramayana-rise-of-a-legend",
+   "date": "2026-12-02",
+   "time": "21:15",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/ramayana_rise_of_a_legend_hindi",
+   "screen": "Screen 2"
+  },
+  {
+   "id": "panari-screen-1_2026-12-02_2120_hunger-games-sunrise-on-the-reaping_2d",
    "hallId": "panari-screen-1",
    "movieId": "hunger-games-sunrise-on-the-reaping",
    "date": "2026-12-02",
@@ -504,7 +1316,177 @@
    "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "panari-screen-1_2026-12-03_1540_hunger-games-sunrise-on-the-reaping",
+   "id": "garden-city-hall-1_2026-12-02_2200_focker-in-law_2d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "focker-in-law",
+   "date": "2026-12-02",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/focker_in_law",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-02_2200_ghost-soldier_2d_3",
+   "hallId": "garden-city-hall-2",
+   "movieId": "ghost-soldier",
+   "date": "2026-12-02",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/ghost_soldier",
+   "screen": "Cinema 3"
+  },
+  {
+   "id": "garden-city-hall-3_2026-12-02_2200_spider-man-brand-new-day_2d_atmos",
+   "hallId": "garden-city-hall-3",
+   "movieId": "spider-man-brand-new-day",
+   "date": "2026-12-02",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/spider_man_brand_new_day",
+   "screen": "Cinema 2 VIP ATMOS"
+  },
+  {
+   "id": "garden-city-imax_2026-12-02_2200_hunger-games-sunrise-on-the-reaping_imax_5",
+   "hallId": "garden-city-imax",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-02",
+   "time": "22:00",
+   "format": "IMAX",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_hunger_games_sunrise_on_the_reaping_2d_imax",
+   "screen": "IMAX Cinema 5"
+  },
+  {
+   "id": "junction-main-hall_2026-12-02_2200_hunger-games-sunrise-on-the-reaping_2d_2",
+   "hallId": "junction-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-02",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 2"
+  },
+  {
+   "id": "sarit-screen-1_2026-12-02_2200_hunger-games-sunrise-on-the-reaping_2d_1",
+   "hallId": "sarit-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-02",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 1"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-02_2200_hunger-games-sunrise-on-the-reaping_2d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-02",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "junction-main-hall_2026-12-03_1100_the-cat-in-the-hat_3d_3",
+   "hallId": "junction-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-03",
+   "time": "11:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_cat_in_the_hat_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-03_1130_the-cat-in-the-hat_2d_4",
+   "hallId": "garden-city-hall-2",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-03",
+   "time": "11:30",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_cat_in_the_hat",
+   "screen": "Cinema 4"
+  },
+  {
+   "id": "panari-screen-1_2026-12-03_1200_focker-in-law_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "focker-in-law",
+   "date": "2026-12-03",
+   "time": "12:00",
+   "format": "2D",
+   "priceKes": 550,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "junction-main-hall_2026-12-03_1300_the-cat-in-the-hat_3d_3",
+   "hallId": "junction-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-03",
+   "time": "13:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_cat_in_the_hat_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "panari-screen-1_2026-12-03_1300_hexed_3d",
+   "hallId": "panari-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-03",
+   "time": "13:00",
+   "format": "3D",
+   "priceKes": 600,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-03_1330_the-cat-in-the-hat_2d_4",
+   "hallId": "garden-city-hall-2",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-03",
+   "time": "13:30",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_cat_in_the_hat",
+   "screen": "Cinema 4"
+  },
+  {
+   "id": "panari-screen-1_2026-12-03_1400_ghost-soldier_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "ghost-soldier",
+   "date": "2026-12-03",
+   "time": "14:00",
+   "format": "2D",
+   "priceKes": 550,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "junction-main-hall_2026-12-03_1500_the-cat-in-the-hat_3d_3",
+   "hallId": "junction-main-hall",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-03",
+   "time": "15:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_cat_in_the_hat_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "panari-screen-1_2026-12-03_1500_hexed_3d",
+   "hallId": "panari-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-03",
+   "time": "15:00",
+   "format": "3D",
+   "priceKes": 600,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-03_1530_the-cat-in-the-hat_2d_4",
+   "hallId": "garden-city-hall-2",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-03",
+   "time": "15:30",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_cat_in_the_hat",
+   "screen": "Cinema 4"
+  },
+  {
+   "id": "panari-screen-1_2026-12-03_1540_hunger-games-sunrise-on-the-reaping_2d",
    "hallId": "panari-screen-1",
    "movieId": "hunger-games-sunrise-on-the-reaping",
    "date": "2026-12-03",
@@ -514,7 +1496,47 @@
    "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "panari-screen-1_2026-12-03_1830_hunger-games-sunrise-on-the-reaping",
+   "id": "junction-main-hall_2026-12-03_1700_spider-man-brand-new-day_3d_3",
+   "hallId": "junction-main-hall",
+   "movieId": "spider-man-brand-new-day",
+   "date": "2026-12-03",
+   "time": "17:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/spider_man_brand_new_day_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "panari-screen-1_2026-12-03_1720_hexed_3d",
+   "hallId": "panari-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-03",
+   "time": "17:20",
+   "format": "3D",
+   "priceKes": 600,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-03_1725_the-cat-in-the-hat_2d_4",
+   "hallId": "garden-city-hall-2",
+   "movieId": "the-cat-in-the-hat",
+   "date": "2026-12-03",
+   "time": "17:25",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_cat_in_the_hat",
+   "screen": "Cinema 4"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-03_1730_focker-in-law_2d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "focker-in-law",
+   "date": "2026-12-03",
+   "time": "17:30",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/focker_in_law",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "panari-screen-1_2026-12-03_1830_hunger-games-sunrise-on-the-reaping_2d",
    "hallId": "panari-screen-1",
    "movieId": "hunger-games-sunrise-on-the-reaping",
    "date": "2026-12-03",
@@ -524,475 +1546,476 @@
    "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "panari-screen-1_2026-12-03_2100_hunger-games-sunrise-on-the-reaping",
-   "hallId": "panari-screen-1",
+   "id": "garden-city-imax_2026-12-03_1900_hunger-games-sunrise-on-the-reaping_imax_5",
+   "hallId": "garden-city-imax",
    "movieId": "hunger-games-sunrise-on-the-reaping",
    "date": "2026-12-03",
-   "time": "21:00",
-   "format": "2D",
-   "priceKes": 550,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
+   "time": "19:00",
+   "format": "IMAX",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_hunger_games_sunrise_on_the_reaping_2d_imax",
+   "screen": "IMAX Cinema 5"
   },
   {
-   "id": "panari-screen-1_2026-12-15_1930_dune-part-three",
-   "hallId": "panari-screen-1",
-   "movieId": "dune-part-three",
-   "date": "2026-12-15",
-   "time": "19:30",
-   "format": "2D",
-   "priceKes": 900,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-15_2210_dune-part-three",
-   "hallId": "panari-screen-1",
-   "movieId": "dune-part-three",
-   "date": "2026-12-15",
-   "time": "22:10",
-   "format": "2D",
-   "priceKes": 900,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-16_0900_dune-part-three",
-   "hallId": "panari-screen-1",
-   "movieId": "dune-part-three",
-   "date": "2026-12-16",
-   "time": "09:00",
-   "format": "2D",
-   "priceKes": 900,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-16_1145_dune-part-three",
-   "hallId": "panari-screen-1",
-   "movieId": "dune-part-three",
-   "date": "2026-12-16",
-   "time": "11:45",
-   "format": "2D",
-   "priceKes": 900,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-16_1430_dune-part-three",
-   "hallId": "panari-screen-1",
-   "movieId": "dune-part-three",
-   "date": "2026-12-16",
-   "time": "14:30",
-   "format": "2D",
-   "priceKes": 900,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-16_1720_dune-part-three",
-   "hallId": "panari-screen-1",
-   "movieId": "dune-part-three",
-   "date": "2026-12-16",
-   "time": "17:20",
-   "format": "2D",
-   "priceKes": 900,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-16_2000_dune-part-three",
-   "hallId": "panari-screen-1",
-   "movieId": "dune-part-three",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "format": "2D",
-   "priceKes": 900,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "panari-screen-1_2026-12-16_2240_dune-part-three",
-   "hallId": "panari-screen-1",
-   "movieId": "dune-part-three",
-   "date": "2026-12-16",
-   "time": "22:40",
-   "format": "2D",
-   "priceKes": 900,
-   "bookingUrl": "https://cinema.angacinemas.com/sky"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1030_avengers-doomsday",
-   "hallId": "nyali-main-hall",
-   "movieId": "avengers-doomsday",
-   "date": "2026-11-29",
-   "time": "10:30",
-   "format": "3D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1400_avengers-doomsday",
-   "hallId": "nyali-main-hall",
-   "movieId": "avengers-doomsday",
-   "date": "2026-11-29",
-   "time": "14:00",
-   "format": "3D",
-   "bookingUrl": "https://nyalicinemax.admit-one.eu/seats/?perfCode=44323"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1415_avengers-doomsday",
-   "hallId": "nyali-main-hall",
-   "movieId": "avengers-doomsday",
-   "date": "2026-11-29",
-   "time": "14:15",
-   "format": "3D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1700_avengers-doomsday",
-   "hallId": "nyali-main-hall",
-   "movieId": "avengers-doomsday",
-   "date": "2026-11-29",
-   "time": "17:00",
-   "format": "3D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1730_avengers-doomsday",
-   "hallId": "nyali-main-hall",
-   "movieId": "avengers-doomsday",
-   "date": "2026-11-29",
-   "time": "17:30",
-   "format": "3D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1745_avengers-doomsday",
-   "hallId": "nyali-main-hall",
-   "movieId": "avengers-doomsday",
-   "date": "2026-11-29",
-   "time": "17:45",
-   "format": "3D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_2030_avengers-doomsday",
-   "hallId": "nyali-main-hall",
-   "movieId": "avengers-doomsday",
-   "date": "2026-11-29",
-   "time": "20:30",
-   "format": "3D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_2100_avengers-doomsday",
-   "hallId": "nyali-main-hall",
-   "movieId": "avengers-doomsday",
-   "date": "2026-11-29",
-   "time": "21:00",
-   "format": "3D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_2115_avengers-doomsday",
-   "hallId": "nyali-main-hall",
-   "movieId": "avengers-doomsday",
-   "date": "2026-11-29",
-   "time": "21:15",
-   "format": "3D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1430_dune-part-three",
-   "hallId": "nyali-main-hall",
-   "movieId": "dune-part-three",
-   "date": "2026-11-29",
-   "time": "14:30",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1800_dune-part-three",
-   "hallId": "nyali-main-hall",
-   "movieId": "dune-part-three",
-   "date": "2026-11-29",
-   "time": "18:00",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_2100_dune-part-three",
-   "hallId": "nyali-main-hall",
-   "movieId": "dune-part-three",
-   "date": "2026-11-29",
-   "time": "21:00",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_2115_dune-part-three",
-   "hallId": "nyali-main-hall",
-   "movieId": "dune-part-three",
-   "date": "2026-11-29",
-   "time": "21:15",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1200_focker-in-law",
-   "hallId": "nyali-main-hall",
-   "movieId": "focker-in-law",
-   "date": "2026-11-29",
-   "time": "12:00",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1430_focker-in-law",
-   "hallId": "nyali-main-hall",
-   "movieId": "focker-in-law",
-   "date": "2026-11-29",
-   "time": "14:30",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1630_focker-in-law",
-   "hallId": "nyali-main-hall",
-   "movieId": "focker-in-law",
-   "date": "2026-11-29",
-   "time": "16:30",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1900_focker-in-law",
-   "hallId": "nyali-main-hall",
-   "movieId": "focker-in-law",
-   "date": "2026-11-29",
+   "id": "junction-main-hall_2026-12-03_1900_hunger-games-sunrise-on-the-reaping_2d_2",
+   "hallId": "junction-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-03",
    "time": "19:00",
    "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 2"
   },
   {
-   "id": "nyali-main-hall_2026-11-29_2115_focker-in-law",
-   "hallId": "nyali-main-hall",
+   "id": "sarit-screen-1_2026-12-03_1900_hunger-games-sunrise-on-the-reaping_2d_1",
+   "hallId": "sarit-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 1"
+  },
+  {
+   "id": "sarit-screen-1_2026-12-03_1900_hexed_3d_2",
+   "hallId": "sarit-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/hexed_3d",
+   "screen": "Screen 2"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-03_1900_hunger-games-sunrise-on-the-reaping_2d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "garden-city-hall-2_2026-12-03_1915_hexed_3d_3",
+   "hallId": "garden-city-hall-2",
+   "movieId": "hexed",
+   "date": "2026-12-03",
+   "time": "19:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/hexed_3d",
+   "screen": "Cinema 3"
+  },
+  {
+   "id": "junction-main-hall_2026-12-03_1915_hexed_3d_1",
+   "hallId": "junction-main-hall",
+   "movieId": "hexed",
+   "date": "2026-12-03",
+   "time": "19:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/hexed_3d",
+   "screen": "Screen 1"
+  },
+  {
+   "id": "panari-screen-1_2026-12-03_1920_ghost-soldier_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "ghost-soldier",
+   "date": "2026-12-03",
+   "time": "19:20",
+   "format": "2D",
+   "priceKes": 550,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-03_1945_focker-in-law_2d_atmos",
+   "hallId": "garden-city-hall-1",
    "movieId": "focker-in-law",
-   "date": "2026-11-29",
-   "time": "21:15",
+   "date": "2026-12-03",
+   "time": "19:45",
    "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/focker_in_law",
+   "screen": "Cinema 1 ATMOS"
   },
   {
-   "id": "nyali-main-hall_2026-11-29_1200_ghost-soldier",
-   "hallId": "nyali-main-hall",
+   "id": "garden-city-hall-2_2026-12-03_1945_ghost-soldier_2d_4",
+   "hallId": "garden-city-hall-2",
    "movieId": "ghost-soldier",
-   "date": "2026-11-29",
-   "time": "12:00",
+   "date": "2026-12-03",
+   "time": "19:45",
    "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/ghost_soldier",
+   "screen": "Cinema 4"
   },
   {
-   "id": "nyali-main-hall_2026-11-29_1600_ghost-soldier",
-   "hallId": "nyali-main-hall",
-   "movieId": "ghost-soldier",
-   "date": "2026-11-29",
-   "time": "16:00",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1830_ghost-soldier",
-   "hallId": "nyali-main-hall",
-   "movieId": "ghost-soldier",
-   "date": "2026-11-29",
-   "time": "18:30",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_2115_ghost-soldier",
-   "hallId": "nyali-main-hall",
-   "movieId": "ghost-soldier",
-   "date": "2026-11-29",
-   "time": "21:15",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_2130_ghost-soldier",
-   "hallId": "nyali-main-hall",
-   "movieId": "ghost-soldier",
-   "date": "2026-11-29",
-   "time": "21:30",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1030_hexed",
-   "hallId": "nyali-main-hall",
-   "movieId": "hexed",
-   "date": "2026-11-29",
-   "time": "10:30",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1200_hexed",
-   "hallId": "nyali-main-hall",
-   "movieId": "hexed",
-   "date": "2026-11-29",
-   "time": "12:00",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_2115_hexed",
-   "hallId": "nyali-main-hall",
-   "movieId": "hexed",
-   "date": "2026-11-29",
-   "time": "21:15",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1400_hexed",
-   "hallId": "nyali-main-hall",
-   "movieId": "hexed",
-   "date": "2026-11-29",
-   "time": "14:00",
-   "format": "3D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1615_hexed",
-   "hallId": "nyali-main-hall",
-   "movieId": "hexed",
-   "date": "2026-11-29",
-   "time": "16:15",
-   "format": "3D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1630_hexed",
-   "hallId": "nyali-main-hall",
-   "movieId": "hexed",
-   "date": "2026-11-29",
-   "time": "16:30",
-   "format": "3D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1400_ramayana-rise-of-a-legend",
-   "hallId": "nyali-main-hall",
-   "movieId": "ramayana-rise-of-a-legend",
-   "date": "2026-11-29",
-   "time": "14:00",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_2000_ramayana-rise-of-a-legend",
-   "hallId": "nyali-main-hall",
-   "movieId": "ramayana-rise-of-a-legend",
-   "date": "2026-11-29",
-   "time": "20:00",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1700_ramayana-rise-of-a-legend",
-   "hallId": "nyali-main-hall",
-   "movieId": "ramayana-rise-of-a-legend",
-   "date": "2026-11-29",
-   "time": "17:00",
-   "format": "3D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1430_the-cat-in-the-hat",
-   "hallId": "nyali-main-hall",
-   "movieId": "the-cat-in-the-hat",
-   "date": "2026-11-29",
-   "time": "14:30",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1645_the-cat-in-the-hat",
-   "hallId": "nyali-main-hall",
-   "movieId": "the-cat-in-the-hat",
-   "date": "2026-11-29",
-   "time": "16:45",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1400_hunger-games-sunrise-on-the-reaping",
-   "hallId": "nyali-main-hall",
+   "id": "panari-screen-1_2026-12-03_2100_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "panari-screen-1",
    "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-11-29",
-   "time": "14:00",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_1800_hunger-games-sunrise-on-the-reaping",
-   "hallId": "nyali-main-hall",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-11-29",
-   "time": "18:00",
-   "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
-  },
-  {
-   "id": "nyali-main-hall_2026-11-29_2100_hunger-games-sunrise-on-the-reaping",
-   "hallId": "nyali-main-hall",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-11-29",
+   "date": "2026-12-03",
    "time": "21:00",
    "format": "2D",
-   "bookingUrl": "https://nyalicinemax.com/"
+   "priceKes": 550,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "garden-city-imax_2026-11-29_tba_hunger-games-sunrise-on-the-reaping",
-   "hallId": "garden-city-imax",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-11-29",
-   "time": "",
-   "format": "IMAX",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/garden-city"
+   "id": "sarit-screen-1_2026-12-03_2115_ramayana-rise-of-a-legend_2d_2",
+   "hallId": "sarit-screen-1",
+   "movieId": "ramayana-rise-of-a-legend",
+   "date": "2026-12-03",
+   "time": "21:15",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/ramayana_rise_of_a_legend_hindi",
+   "screen": "Screen 2"
   },
   {
-   "id": "garden-city-imax_2026-11-30_tba_hunger-games-sunrise-on-the-reaping",
-   "hallId": "garden-city-imax",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-11-30",
-   "time": "",
-   "format": "IMAX",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/garden-city"
+   "id": "panari-screen-1_2026-12-03_2120_focker-in-law_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "focker-in-law",
+   "date": "2026-12-03",
+   "time": "21:20",
+   "format": "2D",
+   "priceKes": 550,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "garden-city-imax_2026-12-01_tba_hunger-games-sunrise-on-the-reaping",
-   "hallId": "garden-city-imax",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-12-01",
-   "time": "",
-   "format": "IMAX",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/garden-city"
+   "id": "garden-city-hall-1_2026-12-03_2200_focker-in-law_2d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "focker-in-law",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/focker_in_law",
+   "screen": "Cinema 1 ATMOS"
   },
   {
-   "id": "garden-city-imax_2026-12-02_tba_hunger-games-sunrise-on-the-reaping",
-   "hallId": "garden-city-imax",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-12-02",
-   "time": "",
-   "format": "IMAX",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/garden-city"
+   "id": "garden-city-hall-2_2026-12-03_2200_ghost-soldier_2d_3",
+   "hallId": "garden-city-hall-2",
+   "movieId": "ghost-soldier",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/ghost_soldier",
+   "screen": "Cinema 3"
   },
   {
-   "id": "garden-city-imax_2026-12-03_tba_hunger-games-sunrise-on-the-reaping",
+   "id": "garden-city-hall-3_2026-12-03_2200_spider-man-brand-new-day_2d_atmos",
+   "hallId": "garden-city-hall-3",
+   "movieId": "spider-man-brand-new-day",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/spider_man_brand_new_day",
+   "screen": "Cinema 2 VIP ATMOS"
+  },
+  {
+   "id": "garden-city-imax_2026-12-03_2200_hunger-games-sunrise-on-the-reaping_imax_5",
    "hallId": "garden-city-imax",
    "movieId": "hunger-games-sunrise-on-the-reaping",
    "date": "2026-12-03",
-   "time": "",
+   "time": "22:00",
    "format": "IMAX",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/garden-city"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/the_hunger_games_sunrise_on_the_reaping_2d_imax",
+   "screen": "IMAX Cinema 5"
   },
   {
-   "id": "garden-city-imax_2026-12-15_1900_dune-part-three",
+   "id": "junction-main-hall_2026-12-03_2200_hunger-games-sunrise-on-the-reaping_2d_2",
+   "hallId": "junction-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/junction/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 2"
+  },
+  {
+   "id": "sarit-screen-1_2026-12-03_2200_hunger-games-sunrise-on-the-reaping_2d_1",
+   "hallId": "sarit-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 1"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-03_2200_hunger-games-sunrise-on-the-reaping_2d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/the_hunger_games_sunrise_on_the_reaping",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "panari-screen-1_2026-12-04_1100_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-04",
+   "time": "11:00",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-04_1100_ghost-soldier_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "ghost-soldier",
+   "date": "2026-12-04",
+   "time": "11:00",
+   "format": "2D",
+   "priceKes": 750,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-04_1240_hexed_3d",
+   "hallId": "panari-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-04",
+   "time": "12:40",
+   "format": "3D",
+   "priceKes": 750,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-04_1345_violent-night-2_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "violent-night-2",
+   "date": "2026-12-04",
+   "time": "13:45",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky",
+   "movieTitle": "Violent Night 2"
+  },
+  {
+   "id": "panari-screen-1_2026-12-04_1440_ghost-soldier_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "ghost-soldier",
+   "date": "2026-12-04",
+   "time": "14:40",
+   "format": "2D",
+   "priceKes": 750,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-04_1545_focker-in-law_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "focker-in-law",
+   "date": "2026-12-04",
+   "time": "15:45",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-04_1630_hexed_3d",
+   "hallId": "panari-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-04",
+   "time": "16:30",
+   "format": "3D",
+   "priceKes": 750,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-04_1740_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-04",
+   "time": "17:40",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-04_1820_violent-night-2_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "violent-night-2",
+   "date": "2026-12-04",
+   "time": "18:20",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky",
+   "movieTitle": "Violent Night 2"
+  },
+  {
+   "id": "panari-screen-1_2026-12-04_2020_violent-night-2_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "violent-night-2",
+   "date": "2026-12-04",
+   "time": "20:20",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky",
+   "movieTitle": "Violent Night 2"
+  },
+  {
+   "id": "panari-screen-1_2026-12-04_2030_focker-in-law_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "focker-in-law",
+   "date": "2026-12-04",
+   "time": "20:30",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-04_2220_ghost-soldier_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "ghost-soldier",
+   "date": "2026-12-04",
+   "time": "22:20",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-04_2220_violent-night-2_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "violent-night-2",
+   "date": "2026-12-04",
+   "time": "22:20",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky",
+   "movieTitle": "Violent Night 2"
+  },
+  {
+   "id": "panari-screen-1_2026-12-05_1100_violent-night-2_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "violent-night-2",
+   "date": "2026-12-05",
+   "time": "11:00",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky",
+   "movieTitle": "Violent Night 2"
+  },
+  {
+   "id": "panari-screen-1_2026-12-05_1100_hexed_3d",
+   "hallId": "panari-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-05",
+   "time": "11:00",
+   "format": "3D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-05_1240_hexed_3d",
+   "hallId": "panari-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-05",
+   "time": "12:40",
+   "format": "3D",
+   "priceKes": 750,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-05_1300_violent-night-2_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "violent-night-2",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky",
+   "movieTitle": "Violent Night 2"
+  },
+  {
+   "id": "panari-screen-1_2026-12-05_1440_ghost-soldier_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "ghost-soldier",
+   "date": "2026-12-05",
+   "time": "14:40",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-05_1545_focker-in-law_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "focker-in-law",
+   "date": "2026-12-05",
+   "time": "15:45",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-05_1620_hexed_3d",
+   "hallId": "panari-screen-1",
+   "movieId": "hexed",
+   "date": "2026-12-05",
+   "time": "16:20",
+   "format": "3D",
+   "priceKes": 750,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-05_1740_hunger-games-sunrise-on-the-reaping_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "hunger-games-sunrise-on-the-reaping",
+   "date": "2026-12-05",
+   "time": "17:40",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-05_1820_violent-night-2_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "violent-night-2",
+   "date": "2026-12-05",
+   "time": "18:20",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky",
+   "movieTitle": "Violent Night 2"
+  },
+  {
+   "id": "panari-screen-1_2026-12-05_2020_violent-night-2_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "violent-night-2",
+   "date": "2026-12-05",
+   "time": "20:20",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky",
+   "movieTitle": "Violent Night 2"
+  },
+  {
+   "id": "panari-screen-1_2026-12-05_2030_focker-in-law_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "focker-in-law",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "panari-screen-1_2026-12-05_2220_violent-night-2_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "violent-night-2",
+   "date": "2026-12-05",
+   "time": "22:20",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky",
+   "movieTitle": "Violent Night 2"
+  },
+  {
+   "id": "panari-screen-1_2026-12-05_2220_ghost-soldier_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "ghost-soldier",
+   "date": "2026-12-05",
+   "time": "22:20",
+   "format": "2D",
+   "priceKes": 700,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "garden-city-imax_2026-12-15_1900_dune-part-three_imax_5",
    "hallId": "garden-city-imax",
    "movieId": "dune-part-three",
    "date": "2026-12-15",
@@ -1002,247 +2025,544 @@
    "screen": "IMAX Cinema 5"
   },
   {
-   "id": "garden-city-imax_2026-12-16_tba_dune-part-three",
-   "hallId": "garden-city-imax",
+   "id": "panari-screen-1_2026-12-15_1930_dune-part-three_2d",
+   "hallId": "panari-screen-1",
    "movieId": "dune-part-three",
-   "date": "2026-12-16",
-   "time": "",
-   "format": "IMAX",
-   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/dune_part_three_2d_imax"
+   "date": "2026-12-15",
+   "time": "19:30",
+   "format": "2D",
+   "priceKes": 900,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
   },
   {
-   "id": "garden-city-imax_2026-12-17_tba_dune-part-three",
-   "hallId": "garden-city-imax",
+   "id": "panari-screen-1_2026-12-15_2210_dune-part-three_2d",
+   "hallId": "panari-screen-1",
+   "movieId": "dune-part-three",
+   "date": "2026-12-15",
+   "time": "22:10",
+   "format": "2D",
+   "priceKes": 900,
+   "bookingUrl": "https://cinema.angacinemas.com/sky"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-17_1115_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-17",
+   "time": "11:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-17_1215_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-17",
+   "time": "12:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-17_1215_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-17",
+   "time": "12:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "sarit-screen-1_2026-12-17_1300_dune-part-three_2d_3",
+   "hallId": "sarit-screen-1",
    "movieId": "dune-part-three",
    "date": "2026-12-17",
-   "time": "",
-   "format": "IMAX",
-   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/dune_part_three_2d_imax"
-  },
-  {
-   "id": "sarit-screen-1_2026-11-29_tba_hunger-games-sunrise-on-the-reaping",
-   "hallId": "sarit-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-11-29",
-   "time": "",
+   "time": "13:00",
    "format": "2D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/dune_part_three",
+   "screen": "Screen 3"
   },
   {
-   "id": "sarit-screen-1_2026-11-29_tba_ramayana-rise-of-a-legend",
-   "hallId": "sarit-screen-1",
-   "movieId": "ramayana-rise-of-a-legend",
-   "date": "2026-11-29",
-   "time": "",
-   "format": "2D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
-  },
-  {
-   "id": "sarit-screen-1_2026-11-29_tba_focker-in-law",
-   "hallId": "sarit-screen-1",
-   "movieId": "focker-in-law",
-   "date": "2026-11-29",
-   "time": "",
-   "format": "2D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
-  },
-  {
-   "id": "sarit-screen-1_2026-11-29_tba_the-cat-in-the-hat",
-   "hallId": "sarit-screen-1",
-   "movieId": "the-cat-in-the-hat",
-   "date": "2026-11-29",
-   "time": "",
+   "id": "two-rivers-main-hall_2026-12-17_1430_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-17",
+   "time": "14:30",
    "format": "3D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
   },
   {
-   "id": "sarit-screen-1_2026-11-29_tba_hexed",
-   "hallId": "sarit-screen-1",
-   "movieId": "hexed",
-   "date": "2026-11-29",
-   "time": "",
+   "id": "garden-city-hall-1_2026-12-17_1530_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-17",
+   "time": "15:30",
    "format": "3D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
   },
   {
-   "id": "sarit-screen-1_2026-11-30_tba_hunger-games-sunrise-on-the-reaping",
-   "hallId": "sarit-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-11-30",
-   "time": "",
-   "format": "2D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
-  },
-  {
-   "id": "sarit-screen-1_2026-11-30_tba_ramayana-rise-of-a-legend",
-   "hallId": "sarit-screen-1",
-   "movieId": "ramayana-rise-of-a-legend",
-   "date": "2026-11-30",
-   "time": "",
-   "format": "2D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
-  },
-  {
-   "id": "sarit-screen-1_2026-11-30_tba_focker-in-law",
-   "hallId": "sarit-screen-1",
-   "movieId": "focker-in-law",
-   "date": "2026-11-30",
-   "time": "",
-   "format": "2D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
-  },
-  {
-   "id": "sarit-screen-1_2026-11-30_tba_the-cat-in-the-hat",
-   "hallId": "sarit-screen-1",
-   "movieId": "the-cat-in-the-hat",
-   "date": "2026-11-30",
-   "time": "",
+   "id": "two-rivers-main-hall_2026-12-17_1530_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-17",
+   "time": "15:30",
    "format": "3D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
   },
   {
-   "id": "sarit-screen-1_2026-11-30_tba_hexed",
+   "id": "sarit-screen-1_2026-12-17_1600_dune-part-three_2d_3",
    "hallId": "sarit-screen-1",
-   "movieId": "hexed",
-   "date": "2026-11-30",
-   "time": "",
+   "movieId": "dune-part-three",
+   "date": "2026-12-17",
+   "time": "16:00",
+   "format": "2D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/dune_part_three",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-17_1745_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-17",
+   "time": "17:45",
    "format": "3D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
   },
   {
-   "id": "sarit-screen-1_2026-12-01_tba_hunger-games-sunrise-on-the-reaping",
-   "hallId": "sarit-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-12-01",
-   "time": "",
-   "format": "2D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
-  },
-  {
-   "id": "sarit-screen-1_2026-12-01_tba_ramayana-rise-of-a-legend",
-   "hallId": "sarit-screen-1",
-   "movieId": "ramayana-rise-of-a-legend",
-   "date": "2026-12-01",
-   "time": "",
-   "format": "2D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
-  },
-  {
-   "id": "sarit-screen-1_2026-12-01_tba_focker-in-law",
-   "hallId": "sarit-screen-1",
-   "movieId": "focker-in-law",
-   "date": "2026-12-01",
-   "time": "",
-   "format": "2D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
-  },
-  {
-   "id": "sarit-screen-1_2026-12-01_tba_the-cat-in-the-hat",
-   "hallId": "sarit-screen-1",
-   "movieId": "the-cat-in-the-hat",
-   "date": "2026-12-01",
-   "time": "",
+   "id": "garden-city-hall-1_2026-12-17_1845_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-17",
+   "time": "18:45",
    "format": "3D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
   },
   {
-   "id": "sarit-screen-1_2026-12-01_tba_hexed",
-   "hallId": "sarit-screen-1",
-   "movieId": "hexed",
-   "date": "2026-12-01",
-   "time": "",
+   "id": "two-rivers-main-hall_2026-12-17_1845_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-17",
+   "time": "18:45",
    "format": "3D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
   },
   {
-   "id": "sarit-screen-1_2026-12-02_tba_hunger-games-sunrise-on-the-reaping",
+   "id": "sarit-screen-1_2026-12-17_1900_dune-part-three_2d_3",
    "hallId": "sarit-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-12-02",
-   "time": "",
+   "movieId": "dune-part-three",
+   "date": "2026-12-17",
+   "time": "19:00",
    "format": "2D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/dune_part_three",
+   "screen": "Screen 3"
   },
   {
-   "id": "sarit-screen-1_2026-12-02_tba_ramayana-rise-of-a-legend",
-   "hallId": "sarit-screen-1",
-   "movieId": "ramayana-rise-of-a-legend",
-   "date": "2026-12-02",
-   "time": "",
-   "format": "2D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
-  },
-  {
-   "id": "sarit-screen-1_2026-12-02_tba_focker-in-law",
-   "hallId": "sarit-screen-1",
-   "movieId": "focker-in-law",
-   "date": "2026-12-02",
-   "time": "",
-   "format": "2D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
-  },
-  {
-   "id": "sarit-screen-1_2026-12-02_tba_the-cat-in-the-hat",
-   "hallId": "sarit-screen-1",
-   "movieId": "the-cat-in-the-hat",
-   "date": "2026-12-02",
-   "time": "",
+   "id": "two-rivers-main-hall_2026-12-17_2100_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-17",
+   "time": "21:00",
    "format": "3D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
   },
   {
-   "id": "sarit-screen-1_2026-12-02_tba_hexed",
-   "hallId": "sarit-screen-1",
-   "movieId": "hexed",
-   "date": "2026-12-02",
-   "time": "",
+   "id": "garden-city-hall-1_2026-12-17_2200_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-17",
+   "time": "22:00",
    "format": "3D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
   },
   {
-   "id": "sarit-screen-1_2026-12-03_tba_hunger-games-sunrise-on-the-reaping",
+   "id": "sarit-screen-1_2026-12-17_2200_dune-part-three_2d_3",
    "hallId": "sarit-screen-1",
-   "movieId": "hunger-games-sunrise-on-the-reaping",
-   "date": "2026-12-03",
-   "time": "",
+   "movieId": "dune-part-three",
+   "date": "2026-12-17",
+   "time": "22:00",
    "format": "2D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/sarit/dune_part_three",
+   "screen": "Screen 3"
   },
   {
-   "id": "sarit-screen-1_2026-12-03_tba_ramayana-rise-of-a-legend",
-   "hallId": "sarit-screen-1",
-   "movieId": "ramayana-rise-of-a-legend",
-   "date": "2026-12-03",
-   "time": "",
-   "format": "2D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
-  },
-  {
-   "id": "sarit-screen-1_2026-12-03_tba_focker-in-law",
-   "hallId": "sarit-screen-1",
-   "movieId": "focker-in-law",
-   "date": "2026-12-03",
-   "time": "",
-   "format": "2D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
-  },
-  {
-   "id": "sarit-screen-1_2026-12-03_tba_the-cat-in-the-hat",
-   "hallId": "sarit-screen-1",
-   "movieId": "the-cat-in-the-hat",
-   "date": "2026-12-03",
-   "time": "",
+   "id": "two-rivers-main-hall_2026-12-17_2200_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-17",
+   "time": "22:00",
    "format": "3D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
   },
   {
-   "id": "sarit-screen-1_2026-12-03_tba_hexed",
-   "hallId": "sarit-screen-1",
-   "movieId": "hexed",
-   "date": "2026-12-03",
-   "time": "",
+   "id": "two-rivers-main-hall_2026-12-18_1115_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-18",
+   "time": "11:15",
    "format": "3D",
-   "bookingUrl": "https://centurycinemax.co.ke/movies/sarit"
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-18_1215_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-18",
+   "time": "12:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-18_1215_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-18",
+   "time": "12:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-18_1430_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-18",
+   "time": "14:30",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-18_1530_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-18",
+   "time": "15:30",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-18_1530_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-18",
+   "time": "15:30",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-18_1745_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-18",
+   "time": "17:45",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-18_1845_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-18",
+   "time": "18:45",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-18_1845_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-18",
+   "time": "18:45",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-18_2100_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-18_2200_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-18_2200_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-18",
+   "time": "22:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-19_1115_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-19",
+   "time": "11:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-19_1215_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-19",
+   "time": "12:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-19_1215_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-19",
+   "time": "12:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-19_1430_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-19",
+   "time": "14:30",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-19_1530_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-19",
+   "time": "15:30",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-19_1530_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-19",
+   "time": "15:30",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-19_1745_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-19",
+   "time": "17:45",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-19_1845_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-19",
+   "time": "18:45",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-19_1845_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-19",
+   "time": "18:45",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-19_2100_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-19_2200_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-19_2200_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-20_1115_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-20",
+   "time": "11:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-20_1215_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-20",
+   "time": "12:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-20_1215_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-20",
+   "time": "12:15",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-20_1430_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-20",
+   "time": "14:30",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-20_1530_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-20",
+   "time": "15:30",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-20_1530_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-20",
+   "time": "15:30",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-20_1745_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-20",
+   "time": "17:45",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-20_1845_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-20",
+   "time": "18:45",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-20_1845_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-20",
+   "time": "18:45",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-20_2100_avengers-doomsday_3d_4",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-20",
+   "time": "21:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 4"
+  },
+  {
+   "id": "garden-city-hall-1_2026-12-20_2200_avengers-doomsday_3d_atmos",
+   "hallId": "garden-city-hall-1",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-20",
+   "time": "22:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/garden/avengers_doomsday_3d_atmos",
+   "screen": "Cinema 1 ATMOS"
+  },
+  {
+   "id": "two-rivers-main-hall_2026-12-20_2200_avengers-doomsday_3d_3",
+   "hallId": "two-rivers-main-hall",
+   "movieId": "avengers-doomsday",
+   "date": "2026-12-20",
+   "time": "22:00",
+   "format": "3D",
+   "bookingUrl": "https://centurycinemax.co.ke/movie/show/rivers/avengers_doomsday_3d",
+   "screen": "Screen 3"
   }
  ]
 }

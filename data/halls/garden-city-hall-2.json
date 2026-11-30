@@ -1,0 +1,1081 @@
+{
+  "id": "garden-city-hall-2",
+  "venueId": "century-cinemax-garden-city",
+  "city": "nairobi",
+  "name": "Century Cinemax — Garden City Mall",
+  "hallName": "Medium Hall",
+  "format": "2D",
+  "bookingUrl": "https://centurycinemax.co.ke/",
+  "address": "Garden City Mall, Thika Road, Nairobi",
+  "dimensions": {
+    "screenWidthMeters": 13,
+    "screenHeightMeters": 5.6,
+    "screenCurvature": 0,
+    "screenBottomHeightMeters": 1.1,
+    "distanceFirstRowMeters": 4.6,
+    "rowSpacingMeters": 1.05,
+    "seatWidthMeters": 0.55,
+    "rowRiseMeters": 0.35
+  },
+  "rows": [
+    {
+      "label": "A",
+      "tier": "Standard",
+      "priceKes": 800,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -4.4
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -3.85
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -3.3
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -2.75
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -2.2
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -1.65
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.1
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -0.55
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": 0
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": 0.55
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 1.1
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 1.65
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 2.2
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.75
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 3.3
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "tier": "Standard",
+      "priceKes": 800,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -4.4
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -3.85
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -3.3
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -2.75
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -2.2
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -1.65
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.1
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -0.55
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": 0
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": 0.55
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 1.1
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 1.65
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 2.2
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.75
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 3.3
+        }
+      ]
+    },
+    {
+      "label": "C",
+      "tier": "Standard",
+      "priceKes": 800,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -4.4
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -3.85
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -3.3
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -2.75
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -2.2
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -1.65
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.1
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -0.55
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": 0
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": 0.55
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 1.1
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 1.65
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 2.2
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.75
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 3.3
+        }
+      ]
+    },
+    {
+      "label": "D",
+      "tier": "Standard",
+      "priceKes": 800,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -4.4
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -3.85
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -3.3
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -2.75
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -2.2
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -1.65
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.1
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -0.55
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": 0
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": 0.55
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 1.1
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 1.65
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 2.2
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.75
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 3.3
+        }
+      ]
+    },
+    {
+      "label": "E",
+      "tier": "Standard",
+      "priceKes": 800,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -4.4
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -3.85
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -3.3
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -2.75
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -2.2
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -1.65
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.1
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -0.55
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": 0
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": 0.55
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 1.1
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 1.65
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 2.2
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.75
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 3.3
+        }
+      ]
+    },
+    {
+      "label": "F",
+      "tier": "Standard",
+      "priceKes": 800,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -4.4
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -3.85
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -3.3
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -2.75
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -2.2
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -1.65
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.1
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -0.55
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": 0
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": 0.55
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 1.1
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 1.65
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 2.2
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.75
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 3.3
+        }
+      ]
+    },
+    {
+      "label": "G",
+      "tier": "Standard",
+      "priceKes": 800,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -4.4
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -3.85
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -3.3
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -2.75
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -2.2
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -1.65
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.1
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -0.55
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": 0
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": 0.55
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 1.1
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 1.65
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 2.2
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.75
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 3.3
+        }
+      ]
+    },
+    {
+      "label": "H",
+      "tier": "Standard",
+      "priceKes": 800,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -4.4
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -3.85
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -3.3
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -2.75
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -2.2
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -1.65
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.1
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -0.55
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": 0
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": 0.55
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 1.1
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 1.65
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 2.2
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.75
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 3.3
+        }
+      ]
+    },
+    {
+      "label": "I",
+      "tier": "Standard",
+      "priceKes": 800,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -4.4
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -3.85
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -3.3
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -2.75
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -2.2
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -1.65
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.1
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -0.55
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": 0
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": 0.55
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 1.1
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 1.65
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 2.2
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.75
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 3.3
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 4.125
+        },
+        {
+          "number": 16,
+          "status": "available",
+          "xOffset": 4.95
+        },
+        {
+          "number": 17,
+          "status": "available",
+          "xOffset": 5.5
+        }
+      ]
+    },
+    {
+      "label": "J",
+      "tier": "Standard",
+      "priceKes": 800,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -4.4
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -3.85
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -3.3
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -2.75
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -2.2
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -1.65
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.1
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -0.55
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": 0
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": 0.55
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 1.1
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 1.65
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 2.2
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.75
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 3.3
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 4.125
+        },
+        {
+          "number": 16,
+          "status": "available",
+          "xOffset": 4.95
+        },
+        {
+          "number": 17,
+          "status": "available",
+          "xOffset": 5.5
+        }
+      ]
+    },
+    {
+      "label": "K",
+      "tier": "Standard",
+      "priceKes": 800,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -4.4
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -3.85
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -3.3
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -2.75
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -2.2
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -1.65
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -1.1
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -0.55
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": 0
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": 0.55
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 1.1
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 1.65
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 2.2
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 2.75
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 3.3
+        },
+        {
+          "number": null,
+          "status": "aisle_gap",
+          "xOffset": 4.125
+        },
+        {
+          "number": 16,
+          "status": "available",
+          "xOffset": 4.95
+        },
+        {
+          "number": 17,
+          "status": "available",
+          "xOffset": 5.5
+        }
+      ]
+    },
+    {
+      "label": "L",
+      "tier": "Standard",
+      "priceKes": 800,
+      "seats": [
+        {
+          "number": 1,
+          "status": "available",
+          "xOffset": -5.5
+        },
+        {
+          "number": 2,
+          "status": "available",
+          "xOffset": -4.95
+        },
+        {
+          "number": 3,
+          "status": "available",
+          "xOffset": -4.4
+        },
+        {
+          "number": 4,
+          "status": "available",
+          "xOffset": -3.85
+        },
+        {
+          "number": 5,
+          "status": "available",
+          "xOffset": -3.3
+        },
+        {
+          "number": 6,
+          "status": "available",
+          "xOffset": -2.75
+        },
+        {
+          "number": 7,
+          "status": "available",
+          "xOffset": -2.2
+        },
+        {
+          "number": 8,
+          "status": "available",
+          "xOffset": -1.65
+        },
+        {
+          "number": 9,
+          "status": "available",
+          "xOffset": -1.1
+        },
+        {
+          "number": 10,
+          "status": "available",
+          "xOffset": -0.55
+        },
+        {
+          "number": 11,
+          "status": "available",
+          "xOffset": 0
+        },
+        {
+          "number": 12,
+          "status": "available",
+          "xOffset": 0.55
+        },
+        {
+          "number": 13,
+          "status": "available",
+          "xOffset": 1.1
+        },
+        {
+          "number": 14,
+          "status": "available",
+          "xOffset": 1.65
+        },
+        {
+          "number": 15,
+          "status": "available",
+          "xOffset": 2.2
+        },
+        {
+          "number": 16,
+          "status": "available",
+          "xOffset": 2.75
+        },
+        {
+          "number": 17,
+          "status": "available",
+          "xOffset": 3.3
+        },
+        {
+          "number": 18,
+          "status": "available",
+          "xOffset": 3.85
+        },
+        {
+          "number": 19,
+          "status": "available",
+          "xOffset": 4.4
+        },
+        {
+          "number": 20,
+          "status": "available",
+          "xOffset": 4.95
+        },
+        {
+          "number": 21,
+          "status": "available",
+          "xOffset": 5.5
+        }
+      ]
+    }
+  ]
+}

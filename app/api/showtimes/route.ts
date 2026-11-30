@@ -15,7 +15,7 @@ export async function GET(req: Request) {
     source: result.source,
     showtimes: result.showtimes.map((s) => {
       const hall = getHall(s.hallId)!;
-      return { ...s, movieTitle: movieOf(s).title, venue: hall.name, hallName: hall.hallName, city: hall.city, bookingUrl: hall.bookingUrl };
+      return { ...s, movieTitle: movieOf(s).title, venue: hall.name, hallName: hall.hallName, city: hall.city, bookingUrl: s.bookingUrl ?? hall.bookingUrl };
     }),
   });
 }

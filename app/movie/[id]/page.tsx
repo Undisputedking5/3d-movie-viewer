@@ -46,7 +46,7 @@ export default async function MoviePage({ params, searchParams }: PageProps<"/mo
       city: hall.city,
       brand,
       place,
-      hallName: hall.hallName,
+      hallName: s.screen ?? hall.hallName,
       time: s.time,
       date: s.date,
       format: s.format,
